@@ -1,16 +1,13 @@
-# Client Insight & Data — Portfolio Data Analyst
-
-Projet portfolio construit pour une candidature au poste de **Data Analyst**,
-département **Client Insight & Data**, d'une maison de joaillerie de luxe.
-
+# Client Insight & Data 
+Projet  de simulation d'analyse de données d'une maison de joaillerie VCA
 > **Toutes les données de ce projet sont 100% simulées.** Aucune donnée
-> réelle n'est utilisé. Ce projet est un exercice pédagogique de portfolio technique.
+> réelle n'est utilisé. 
 
 ---
 
 ## Pourquoi ce projet
 
-L'offre de poste couvre deux volets qui se répondent : une expertise **valeur
+Le projet couvre deux volets qui se répondent : une expertise **valeur
 et fidélisation client** (CLV, rétention, panier moyen, RFM) et une expertise
 **parcours client omnicanal** (boutique / digital / événementiel), le tout au
 service d'une mission transverse d'**harmonisation des indicateurs entre le
