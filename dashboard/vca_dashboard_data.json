@@ -1,416 +1,7261 @@
 {
-  "generated_at": "2026-08-14T09:57:52Z",
+  "observation_start": "2024-09-01",
+  "observation_end_exclusive": "2026-08-01",
   "overview": {
     "nb_clients": 4000,
+    "nb_acheteurs": 3608,
     "nb_transactions": 7547,
     "nb_marches": 5,
-    "clv_moyenne_eur": 40632.0,
+    "clv_moyenne_eur": 40631.83,
     "part_omnicanal_pct": 37.9,
-    "taux_actifs_6m_pct": 70.3,
+    "taux_actifs_6m_pct": 79.1,
     "part_vic_pct": 17.8,
-    "montant_total_eur": 162527308.0,
-    "taux_retention_12m_pct": 18.9
+    "montant_total_eur": 162527307.71,
+    "panier_moyen_eur": 21535.35,
+    "taux_retention_12m_pct": 18.0
   },
   "clv_par_marche_tier": [
     {
-      "market": "France (siège)",
-      "tier": "Découverte",
-      "nb_clients": 467,
-      "clv_moyenne_eur": 6382.0,
-      "clv_mediane_eur": 2234.0,
-      "transactions_moyennes": 1.2
-    },
-    {
-      "market": "France (siège)",
+      "market": "Chine",
       "tier": "Client fidèle",
-      "nb_clients": 331,
-      "clv_moyenne_eur": 34032.0,
-      "clv_mediane_eur": 31953.0,
-      "transactions_moyennes": 2.3
-    },
-    {
-      "market": "France (siège)",
-      "tier": "VIC",
-      "nb_clients": 154,
-      "clv_moyenne_eur": 118656.0,
-      "clv_mediane_eur": 113926.0,
-      "transactions_moyennes": 2.8
-    },
-    {
-      "market": "France (siège)",
-      "tier": "Very VIP",
-      "nb_clients": 11,
-      "clv_moyenne_eur": 424165.0,
-      "clv_mediane_eur": 303113.0,
-      "transactions_moyennes": 3.4
-    },
-    {
-      "market": "USA",
-      "tier": "Découverte",
-      "nb_clients": 434,
-      "clv_moyenne_eur": 5866.0,
-      "clv_mediane_eur": 1463.0,
-      "transactions_moyennes": 1.1
-    },
-    {
-      "market": "USA",
-      "tier": "Client fidèle",
-      "nb_clients": 328,
-      "clv_moyenne_eur": 34465.0,
-      "clv_mediane_eur": 32042.0,
-      "transactions_moyennes": 2.3
-    },
-    {
-      "market": "USA",
-      "tier": "VIC",
-      "nb_clients": 163,
-      "clv_moyenne_eur": 117618.0,
-      "clv_mediane_eur": 111418.0,
-      "transactions_moyennes": 2.9
-    },
-    {
-      "market": "USA",
-      "tier": "Very VIP",
-      "nb_clients": 12,
-      "clv_moyenne_eur": 331925.0,
-      "clv_mediane_eur": 243279.0,
-      "transactions_moyennes": 3.4
-    },
-    {
-      "market": "Japon",
-      "tier": "Découverte",
-      "nb_clients": 266,
-      "clv_moyenne_eur": 5740.0,
-      "clv_mediane_eur": 1661.0,
-      "transactions_moyennes": 1.2
-    },
-    {
-      "market": "Japon",
-      "tier": "Client fidèle",
-      "nb_clients": 204,
-      "clv_moyenne_eur": 33855.0,
-      "clv_mediane_eur": 30620.0,
-      "transactions_moyennes": 2.4
-    },
-    {
-      "market": "Japon",
-      "tier": "VIC",
-      "nb_clients": 94,
-      "clv_moyenne_eur": 116039.0,
-      "clv_mediane_eur": 110047.0,
-      "transactions_moyennes": 2.9
-    },
-    {
-      "market": "Japon",
-      "tier": "Very VIP",
-      "nb_clients": 9,
-      "clv_moyenne_eur": 480470.0,
-      "clv_mediane_eur": 278760.0,
-      "transactions_moyennes": 4.1
+      "nb_clients": 316,
+      "clv_moyenne_eur": 34557.18,
+      "clv_mediane_eur": 31459.08,
+      "transactions_moyennes": 2.46
     },
     {
       "market": "Chine",
       "tier": "Découverte",
       "nb_clients": 406,
-      "clv_moyenne_eur": 5858.0,
-      "clv_mediane_eur": 1560.0,
-      "transactions_moyennes": 1.1
-    },
-    {
-      "market": "Chine",
-      "tier": "Client fidèle",
-      "nb_clients": 316,
-      "clv_moyenne_eur": 34557.0,
-      "clv_mediane_eur": 31459.0,
-      "transactions_moyennes": 2.5
+      "clv_moyenne_eur": 5858.12,
+      "clv_mediane_eur": 1559.83,
+      "transactions_moyennes": 1.12
     },
     {
       "market": "Chine",
       "tier": "VIC",
       "nb_clients": 142,
-      "clv_moyenne_eur": 115517.0,
-      "clv_mediane_eur": 109904.0,
-      "transactions_moyennes": 2.7
+      "clv_moyenne_eur": 115517.02,
+      "clv_mediane_eur": 109903.67,
+      "transactions_moyennes": 2.65
     },
     {
       "market": "Chine",
       "tier": "Very VIP",
       "nb_clients": 19,
-      "clv_moyenne_eur": 507599.0,
-      "clv_mediane_eur": 271087.0,
-      "transactions_moyennes": 3.7
+      "clv_moyenne_eur": 507598.68,
+      "clv_mediane_eur": 271086.59,
+      "transactions_moyennes": 3.74
     },
     {
-      "market": "Moyen-Orient",
+      "market": "France (siège)",
+      "tier": "Client fidèle",
+      "nb_clients": 331,
+      "clv_moyenne_eur": 34032.04,
+      "clv_mediane_eur": 31952.78,
+      "transactions_moyennes": 2.28
+    },
+    {
+      "market": "France (siège)",
       "tier": "Découverte",
-      "nb_clients": 301,
-      "clv_moyenne_eur": 5476.0,
-      "clv_mediane_eur": 1315.0,
-      "transactions_moyennes": 1.2
+      "nb_clients": 467,
+      "clv_moyenne_eur": 6382.27,
+      "clv_mediane_eur": 2234.23,
+      "transactions_moyennes": 1.18
+    },
+    {
+      "market": "France (siège)",
+      "tier": "VIC",
+      "nb_clients": 154,
+      "clv_moyenne_eur": 118656.46,
+      "clv_mediane_eur": 113926.22,
+      "transactions_moyennes": 2.82
+    },
+    {
+      "market": "France (siège)",
+      "tier": "Very VIP",
+      "nb_clients": 11,
+      "clv_moyenne_eur": 424164.59,
+      "clv_mediane_eur": 303112.56,
+      "transactions_moyennes": 3.36
+    },
+    {
+      "market": "Japon",
+      "tier": "Client fidèle",
+      "nb_clients": 204,
+      "clv_moyenne_eur": 33854.57,
+      "clv_mediane_eur": 30619.67,
+      "transactions_moyennes": 2.39
+    },
+    {
+      "market": "Japon",
+      "tier": "Découverte",
+      "nb_clients": 266,
+      "clv_moyenne_eur": 5740.22,
+      "clv_mediane_eur": 1660.94,
+      "transactions_moyennes": 1.19
+    },
+    {
+      "market": "Japon",
+      "tier": "VIC",
+      "nb_clients": 94,
+      "clv_moyenne_eur": 116039.34,
+      "clv_mediane_eur": 110046.9,
+      "transactions_moyennes": 2.85
+    },
+    {
+      "market": "Japon",
+      "tier": "Very VIP",
+      "nb_clients": 9,
+      "clv_moyenne_eur": 480469.96,
+      "clv_mediane_eur": 278760.04,
+      "transactions_moyennes": 4.11
     },
     {
       "market": "Moyen-Orient",
       "tier": "Client fidèle",
       "nb_clients": 233,
-      "clv_moyenne_eur": 33892.0,
-      "clv_mediane_eur": 31245.0,
-      "transactions_moyennes": 2.2
+      "clv_moyenne_eur": 33891.96,
+      "clv_mediane_eur": 31244.54,
+      "transactions_moyennes": 2.24
+    },
+    {
+      "market": "Moyen-Orient",
+      "tier": "Découverte",
+      "nb_clients": 301,
+      "clv_moyenne_eur": 5476.49,
+      "clv_mediane_eur": 1314.59,
+      "transactions_moyennes": 1.22
     },
     {
       "market": "Moyen-Orient",
       "tier": "VIC",
       "nb_clients": 101,
-      "clv_moyenne_eur": 118409.0,
-      "clv_mediane_eur": 105785.0,
-      "transactions_moyennes": 2.8
+      "clv_moyenne_eur": 118409.18,
+      "clv_mediane_eur": 105784.77,
+      "transactions_moyennes": 2.83
     },
     {
       "market": "Moyen-Orient",
       "tier": "Very VIP",
       "nb_clients": 9,
-      "clv_moyenne_eur": 424689.0,
+      "clv_moyenne_eur": 424689.18,
       "clv_mediane_eur": 332037.0,
-      "transactions_moyennes": 3.9
+      "transactions_moyennes": 3.89
+    },
+    {
+      "market": "USA",
+      "tier": "Client fidèle",
+      "nb_clients": 328,
+      "clv_moyenne_eur": 34464.73,
+      "clv_mediane_eur": 32042.27,
+      "transactions_moyennes": 2.34
+    },
+    {
+      "market": "USA",
+      "tier": "Découverte",
+      "nb_clients": 434,
+      "clv_moyenne_eur": 5866.02,
+      "clv_mediane_eur": 1463.13,
+      "transactions_moyennes": 1.14
+    },
+    {
+      "market": "USA",
+      "tier": "VIC",
+      "nb_clients": 163,
+      "clv_moyenne_eur": 117617.72,
+      "clv_mediane_eur": 111417.55,
+      "transactions_moyennes": 2.91
+    },
+    {
+      "market": "USA",
+      "tier": "Very VIP",
+      "nb_clients": 12,
+      "clv_moyenne_eur": 331925.47,
+      "clv_mediane_eur": 243279.08,
+      "transactions_moyennes": 3.42
+    }
+  ],
+  "clv_par_tier": [
+    {
+      "tier": "Client fidèle",
+      "nb_clients": 1412,
+      "clv_moyenne_eur": 34201.32,
+      "clv_mediane_eur": 31470.2,
+      "transactions_moyennes": 2.34
+    },
+    {
+      "tier": "Découverte",
+      "nb_clients": 1874,
+      "clv_moyenne_eur": 5912.54,
+      "clv_mediane_eur": 1621.15,
+      "transactions_moyennes": 1.16
+    },
+    {
+      "tier": "VIC",
+      "nb_clients": 654,
+      "clv_moyenne_eur": 117301.57,
+      "clv_mediane_eur": 111221.29,
+      "transactions_moyennes": 2.81
+    },
+    {
+      "tier": "Very VIP",
+      "nb_clients": 60,
+      "clv_moyenne_eur": 440662.05,
+      "clv_mediane_eur": 272949.98,
+      "transactions_moyennes": 3.68
     }
   ],
   "harmonisation_marches": [
     {
       "market": "Chine",
       "nb_clients": 883,
-      "clv_moyenne_eur": 44560.0,
+      "clv_moyenne_eur": 44559.75,
+      "clv_mediane_eur": 20340.27,
       "part_vic_pct": 18.2,
       "part_omnicanal_pct": 39.0,
-      "taux_actifs_pct": 69.3,
+      "taux_actifs_pct": 78.9,
       "part_acquisition_digitale_pct": 19.3,
       "transactions_moyennes": 1.9
     },
     {
       "market": "Japon",
       "nb_clients": 573,
-      "clv_moyenne_eur": 41300.0,
+      "clv_moyenne_eur": 41300.45,
+      "clv_mediane_eur": 19657.11,
       "part_vic_pct": 18.0,
       "part_omnicanal_pct": 38.9,
-      "taux_actifs_pct": 71.7,
+      "taux_actifs_pct": 81.2,
       "part_acquisition_digitale_pct": 19.9,
       "transactions_moyennes": 1.94
     },
     {
       "market": "USA",
       "nb_clients": 937,
-      "clv_moyenne_eur": 39493.0,
+      "clv_moyenne_eur": 39493.15,
+      "clv_mediane_eur": 20556.11,
       "part_vic_pct": 18.7,
       "part_omnicanal_pct": 38.6,
-      "taux_actifs_pct": 69.7,
+      "taux_actifs_pct": 78.1,
       "part_acquisition_digitale_pct": 21.0,
       "transactions_moyennes": 1.89
     },
     {
       "market": "Moyen-Orient",
       "nb_clients": 644,
-      "clv_moyenne_eur": 39327.0,
+      "clv_moyenne_eur": 39327.3,
+      "clv_mediane_eur": 20503.68,
       "part_vic_pct": 17.1,
       "part_omnicanal_pct": 34.9,
-      "taux_actifs_pct": 71.6,
+      "taux_actifs_pct": 80.1,
       "part_acquisition_digitale_pct": 17.7,
       "transactions_moyennes": 1.88
     },
     {
       "market": "France (siège)",
       "nb_clients": 963,
-      "clv_moyenne_eur": 38613.0,
+      "clv_moyenne_eur": 38612.7,
+      "clv_mediane_eur": 18852.07,
       "part_vic_pct": 17.1,
       "part_omnicanal_pct": 37.4,
-      "taux_actifs_pct": 70.0,
+      "taux_actifs_pct": 78.5,
       "part_acquisition_digitale_pct": 20.5,
       "transactions_moyennes": 1.84
     }
   ],
   "mix_omnicanal": [
     {
-      "market": "France (siège)",
-      "segment": "Mono-canal",
-      "nb_clients": 515,
-      "clv_moyenne_eur": 27261.0
-    },
-    {
-      "market": "France (siège)",
-      "segment": "Omnicanal",
-      "nb_clients": 360,
-      "clv_moyenne_eur": 64290.0
-    },
-    {
-      "market": "USA",
-      "segment": "Mono-canal",
-      "nb_clients": 481,
-      "clv_moyenne_eur": 32072.0
-    },
-    {
-      "market": "USA",
-      "segment": "Omnicanal",
-      "nb_clients": 362,
-      "clv_moyenne_eur": 59609.0
-    },
-    {
-      "market": "Japon",
-      "segment": "Mono-canal",
-      "nb_clients": 294,
-      "clv_moyenne_eur": 32905.0
-    },
-    {
-      "market": "Japon",
-      "segment": "Omnicanal",
-      "nb_clients": 223,
-      "clv_moyenne_eur": 62741.0
-    },
-    {
       "market": "Chine",
       "segment": "Mono-canal",
       "nb_clients": 448,
-      "clv_moyenne_eur": 34156.0
+      "clv_moyenne_eur": 34156.15
     },
     {
       "market": "Chine",
       "segment": "Omnicanal",
       "nb_clients": 344,
-      "clv_moyenne_eur": 69896.0
+      "clv_moyenne_eur": 69896.23
+    },
+    {
+      "market": "France (siège)",
+      "segment": "Mono-canal",
+      "nb_clients": 515,
+      "clv_moyenne_eur": 27261.21
+    },
+    {
+      "market": "France (siège)",
+      "segment": "Omnicanal",
+      "nb_clients": 360,
+      "clv_moyenne_eur": 64290.3
+    },
+    {
+      "market": "Japon",
+      "segment": "Mono-canal",
+      "nb_clients": 294,
+      "clv_moyenne_eur": 32904.81
+    },
+    {
+      "market": "Japon",
+      "segment": "Omnicanal",
+      "nb_clients": 223,
+      "clv_moyenne_eur": 62740.56
     },
     {
       "market": "Moyen-Orient",
       "segment": "Mono-canal",
       "nb_clients": 356,
-      "clv_moyenne_eur": 30952.0
+      "clv_moyenne_eur": 30952.5
     },
     {
       "market": "Moyen-Orient",
       "segment": "Omnicanal",
       "nb_clients": 225,
-      "clv_moyenne_eur": 63590.0
+      "clv_moyenne_eur": 63589.74
+    },
+    {
+      "market": "USA",
+      "segment": "Mono-canal",
+      "nb_clients": 481,
+      "clv_moyenne_eur": 32071.76
+    },
+    {
+      "market": "USA",
+      "segment": "Omnicanal",
+      "nb_clients": 362,
+      "clv_moyenne_eur": 59609.3
     }
   ],
   "aov_frequence": [
     {
       "category": "Haute Joaillerie",
       "nb_clients_acheteurs": 536,
-      "panier_moyen_eur": 134835.0,
+      "nb_transactions": 565,
+      "montant_total_eur": 76181732.55,
+      "panier_moyen_eur": 134834.92,
       "frequence_moyenne": 1.05
     },
     {
       "category": "Horlogerie",
       "nb_clients_acheteurs": 1034,
-      "panier_moyen_eur": 30205.0,
+      "nb_transactions": 1163,
+      "montant_total_eur": 35128150.54,
+      "panier_moyen_eur": 30204.77,
       "frequence_moyenne": 1.12
     },
     {
       "category": "Joaillerie",
       "nb_clients_acheteurs": 1727,
-      "panier_moyen_eur": 16237.0,
+      "nb_transactions": 2251,
+      "montant_total_eur": 36549937.87,
+      "panier_moyen_eur": 16237.2,
       "frequence_moyenne": 1.3
     },
     {
       "category": "Mariage",
       "nb_clients_acheteurs": 912,
-      "panier_moyen_eur": 12260.0,
+      "nb_transactions": 1018,
+      "montant_total_eur": 12480701.39,
+      "panier_moyen_eur": 12260.02,
       "frequence_moyenne": 1.12
     },
     {
       "category": "Accessoires & Parfums",
       "nb_clients_acheteurs": 1941,
-      "panier_moyen_eur": 858.0,
+      "nb_transactions": 2550,
+      "montant_total_eur": 2186785.36,
+      "panier_moyen_eur": 857.56,
       "frequence_moyenne": 1.31
+    }
+  ],
+  "aov_frequence_par_marche": [
+    {
+      "market": "Chine",
+      "category": "Haute Joaillerie",
+      "nb_clients_acheteurs": 126,
+      "nb_transactions": 137,
+      "montant_total_eur": 20428717.78,
+      "panier_moyen_eur": 149114.73,
+      "frequence_moyenne": 1.09
+    },
+    {
+      "market": "Moyen-Orient",
+      "category": "Haute Joaillerie",
+      "nb_clients_acheteurs": 77,
+      "nb_transactions": 80,
+      "montant_total_eur": 11158687.48,
+      "panier_moyen_eur": 139483.59,
+      "frequence_moyenne": 1.04
+    },
+    {
+      "market": "Japon",
+      "category": "Haute Joaillerie",
+      "nb_clients_acheteurs": 80,
+      "nb_transactions": 84,
+      "montant_total_eur": 11515641.49,
+      "panier_moyen_eur": 137090.97,
+      "frequence_moyenne": 1.05
+    },
+    {
+      "market": "France (siège)",
+      "category": "Haute Joaillerie",
+      "nb_clients_acheteurs": 127,
+      "nb_transactions": 132,
+      "montant_total_eur": 16892465.71,
+      "panier_moyen_eur": 127973.23,
+      "frequence_moyenne": 1.04
+    },
+    {
+      "market": "USA",
+      "category": "Haute Joaillerie",
+      "nb_clients_acheteurs": 126,
+      "nb_transactions": 132,
+      "montant_total_eur": 16186220.09,
+      "panier_moyen_eur": 122622.88,
+      "frequence_moyenne": 1.05
+    },
+    {
+      "market": "Moyen-Orient",
+      "category": "Horlogerie",
+      "nb_clients_acheteurs": 157,
+      "nb_transactions": 179,
+      "montant_total_eur": 5638075.52,
+      "panier_moyen_eur": 31497.63,
+      "frequence_moyenne": 1.14
+    },
+    {
+      "market": "Chine",
+      "category": "Horlogerie",
+      "nb_clients_acheteurs": 226,
+      "nb_transactions": 247,
+      "montant_total_eur": 7482087.95,
+      "panier_moyen_eur": 30291.85,
+      "frequence_moyenne": 1.09
+    },
+    {
+      "market": "France (siège)",
+      "category": "Horlogerie",
+      "nb_clients_acheteurs": 245,
+      "nb_transactions": 280,
+      "montant_total_eur": 8441705.46,
+      "panier_moyen_eur": 30148.95,
+      "frequence_moyenne": 1.14
+    },
+    {
+      "market": "USA",
+      "category": "Horlogerie",
+      "nb_clients_acheteurs": 268,
+      "nb_transactions": 305,
+      "montant_total_eur": 9152698.52,
+      "panier_moyen_eur": 30008.85,
+      "frequence_moyenne": 1.14
+    },
+    {
+      "market": "Japon",
+      "category": "Horlogerie",
+      "nb_clients_acheteurs": 138,
+      "nb_transactions": 152,
+      "montant_total_eur": 4413583.09,
+      "panier_moyen_eur": 29036.73,
+      "frequence_moyenne": 1.1
+    },
+    {
+      "market": "Chine",
+      "category": "Joaillerie",
+      "nb_clients_acheteurs": 369,
+      "nb_transactions": 469,
+      "montant_total_eur": 7830895.68,
+      "panier_moyen_eur": 16697.01,
+      "frequence_moyenne": 1.27
+    },
+    {
+      "market": "Moyen-Orient",
+      "category": "Joaillerie",
+      "nb_clients_acheteurs": 273,
+      "nb_transactions": 367,
+      "montant_total_eur": 6052590.15,
+      "panier_moyen_eur": 16492.07,
+      "frequence_moyenne": 1.34
+    },
+    {
+      "market": "USA",
+      "category": "Joaillerie",
+      "nb_clients_acheteurs": 407,
+      "nb_transactions": 528,
+      "montant_total_eur": 8605879.06,
+      "panier_moyen_eur": 16299.01,
+      "frequence_moyenne": 1.3
+    },
+    {
+      "market": "Japon",
+      "category": "Joaillerie",
+      "nb_clients_acheteurs": 251,
+      "nb_transactions": 347,
+      "montant_total_eur": 5602799.31,
+      "panier_moyen_eur": 16146.4,
+      "frequence_moyenne": 1.38
+    },
+    {
+      "market": "France (siège)",
+      "category": "Joaillerie",
+      "nb_clients_acheteurs": 427,
+      "nb_transactions": 540,
+      "montant_total_eur": 8457773.67,
+      "panier_moyen_eur": 15662.54,
+      "frequence_moyenne": 1.26
+    },
+    {
+      "market": "Moyen-Orient",
+      "category": "Mariage",
+      "nb_clients_acheteurs": 144,
+      "nb_transactions": 164,
+      "montant_total_eur": 2121423.34,
+      "panier_moyen_eur": 12935.51,
+      "frequence_moyenne": 1.14
+    },
+    {
+      "market": "France (siège)",
+      "category": "Mariage",
+      "nb_clients_acheteurs": 212,
+      "nb_transactions": 235,
+      "montant_total_eur": 2882976.87,
+      "panier_moyen_eur": 12267.99,
+      "frequence_moyenne": 1.11
+    },
+    {
+      "market": "Chine",
+      "category": "Mariage",
+      "nb_clients_acheteurs": 230,
+      "nb_transactions": 257,
+      "montant_total_eur": 3108668.03,
+      "panier_moyen_eur": 12095.98,
+      "frequence_moyenne": 1.12
+    },
+    {
+      "market": "USA",
+      "category": "Mariage",
+      "nb_clients_acheteurs": 195,
+      "nb_transactions": 212,
+      "montant_total_eur": 2560847.9,
+      "panier_moyen_eur": 12079.47,
+      "frequence_moyenne": 1.09
+    },
+    {
+      "market": "Japon",
+      "category": "Mariage",
+      "nb_clients_acheteurs": 131,
+      "nb_transactions": 150,
+      "montant_total_eur": 1806785.25,
+      "panier_moyen_eur": 12045.24,
+      "frequence_moyenne": 1.15
+    },
+    {
+      "market": "Chine",
+      "category": "Accessoires & Parfums",
+      "nb_clients_acheteurs": 429,
+      "nb_transactions": 570,
+      "montant_total_eur": 495888.45,
+      "panier_moyen_eur": 869.98,
+      "frequence_moyenne": 1.33
+    },
+    {
+      "market": "France (siège)",
+      "category": "Accessoires & Parfums",
+      "nb_clients_acheteurs": 452,
+      "nb_transactions": 587,
+      "montant_total_eur": 509109.26,
+      "panier_moyen_eur": 867.31,
+      "frequence_moyenne": 1.3
+    },
+    {
+      "market": "Japon",
+      "category": "Accessoires & Parfums",
+      "nb_clients_acheteurs": 282,
+      "nb_transactions": 377,
+      "montant_total_eur": 326349.29,
+      "panier_moyen_eur": 865.65,
+      "frequence_moyenne": 1.34
+    },
+    {
+      "market": "Moyen-Orient",
+      "category": "Accessoires & Parfums",
+      "nb_clients_acheteurs": 315,
+      "nb_transactions": 419,
+      "montant_total_eur": 356004.1,
+      "panier_moyen_eur": 849.65,
+      "frequence_moyenne": 1.33
+    },
+    {
+      "market": "USA",
+      "category": "Accessoires & Parfums",
+      "nb_clients_acheteurs": 463,
+      "nb_transactions": 597,
+      "montant_total_eur": 499434.26,
+      "panier_moyen_eur": 836.57,
+      "frequence_moyenne": 1.29
     }
   ],
   "cohortes_retention": [
     {
+      "month_number": 0,
+      "retention_pct": 100.0,
+      "eligible_clients": 3608,
+      "active_clients": 3608
+    },
+    {
       "month_number": 1,
-      "retention_pct": 0.5
+      "retention_pct": 0.0,
+      "eligible_clients": 3413,
+      "active_clients": 1
     },
     {
       "month_number": 2,
-      "retention_pct": 0.6
+      "retention_pct": 0.3,
+      "eligible_clients": 3209,
+      "active_clients": 9
     },
     {
       "month_number": 3,
-      "retention_pct": 4.2
+      "retention_pct": 3.7,
+      "eligible_clients": 3002,
+      "active_clients": 112
     },
     {
       "month_number": 4,
-      "retention_pct": 18.1
+      "retention_pct": 16.4,
+      "eligible_clients": 2806,
+      "active_clients": 459
     },
     {
       "month_number": 5,
-      "retention_pct": 40.5
+      "retention_pct": 34.8,
+      "eligible_clients": 2580,
+      "active_clients": 899
     },
     {
       "month_number": 6,
-      "retention_pct": 31.5
+      "retention_pct": 29.6,
+      "eligible_clients": 2372,
+      "active_clients": 703
     },
     {
       "month_number": 7,
-      "retention_pct": 9.0
+      "retention_pct": 7.9,
+      "eligible_clients": 2165,
+      "active_clients": 171
     },
     {
       "month_number": 8,
-      "retention_pct": 7.2
+      "retention_pct": 6.0,
+      "eligible_clients": 1962,
+      "active_clients": 117
     },
     {
       "month_number": 9,
-      "retention_pct": 13.8
+      "retention_pct": 13.5,
+      "eligible_clients": 1786,
+      "active_clients": 242
     },
     {
       "month_number": 10,
-      "retention_pct": 23.2
+      "retention_pct": 20.8,
+      "eligible_clients": 1574,
+      "active_clients": 328
     },
     {
       "month_number": 11,
-      "retention_pct": 25.0
+      "retention_pct": 22.4,
+      "eligible_clients": 1375,
+      "active_clients": 308
     },
     {
       "month_number": 12,
-      "retention_pct": 18.9
+      "retention_pct": 18.0,
+      "eligible_clients": 1169,
+      "active_clients": 211
+    }
+  ],
+  "cohortes_matrice": [
+    {
+      "market": "Chine",
+      "cohort_month": "2024-12",
+      "month_number": 0,
+      "eligible_clients": 3,
+      "active_clients": 3
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2024-12",
+      "month_number": 1,
+      "eligible_clients": 3,
+      "active_clients": 0
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2024-12",
+      "month_number": 2,
+      "eligible_clients": 3,
+      "active_clients": 0
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2024-12",
+      "month_number": 3,
+      "eligible_clients": 3,
+      "active_clients": 0
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2024-12",
+      "month_number": 4,
+      "eligible_clients": 3,
+      "active_clients": 0
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2024-12",
+      "month_number": 5,
+      "eligible_clients": 3,
+      "active_clients": 1
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2024-12",
+      "month_number": 6,
+      "eligible_clients": 3,
+      "active_clients": 2
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2024-12",
+      "month_number": 7,
+      "eligible_clients": 3,
+      "active_clients": 0
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2024-12",
+      "month_number": 8,
+      "eligible_clients": 3,
+      "active_clients": 0
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2024-12",
+      "month_number": 9,
+      "eligible_clients": 3,
+      "active_clients": 1
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2024-12",
+      "month_number": 10,
+      "eligible_clients": 3,
+      "active_clients": 1
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2024-12",
+      "month_number": 11,
+      "eligible_clients": 3,
+      "active_clients": 1
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2024-12",
+      "month_number": 12,
+      "eligible_clients": 3,
+      "active_clients": 0
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-01",
+      "month_number": 0,
+      "eligible_clients": 17,
+      "active_clients": 17
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-01",
+      "month_number": 1,
+      "eligible_clients": 17,
+      "active_clients": 0
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-01",
+      "month_number": 2,
+      "eligible_clients": 17,
+      "active_clients": 0
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-01",
+      "month_number": 3,
+      "eligible_clients": 17,
+      "active_clients": 1
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-01",
+      "month_number": 4,
+      "eligible_clients": 17,
+      "active_clients": 2
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-01",
+      "month_number": 5,
+      "eligible_clients": 17,
+      "active_clients": 7
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-01",
+      "month_number": 6,
+      "eligible_clients": 17,
+      "active_clients": 5
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-01",
+      "month_number": 7,
+      "eligible_clients": 17,
+      "active_clients": 0
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-01",
+      "month_number": 8,
+      "eligible_clients": 17,
+      "active_clients": 0
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-01",
+      "month_number": 9,
+      "eligible_clients": 17,
+      "active_clients": 3
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-01",
+      "month_number": 10,
+      "eligible_clients": 17,
+      "active_clients": 7
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-01",
+      "month_number": 11,
+      "eligible_clients": 17,
+      "active_clients": 2
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-01",
+      "month_number": 12,
+      "eligible_clients": 17,
+      "active_clients": 2
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-02",
+      "month_number": 0,
+      "eligible_clients": 33,
+      "active_clients": 33
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-02",
+      "month_number": 1,
+      "eligible_clients": 33,
+      "active_clients": 0
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-02",
+      "month_number": 2,
+      "eligible_clients": 33,
+      "active_clients": 0
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-02",
+      "month_number": 3,
+      "eligible_clients": 33,
+      "active_clients": 1
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-02",
+      "month_number": 4,
+      "eligible_clients": 33,
+      "active_clients": 10
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-02",
+      "month_number": 5,
+      "eligible_clients": 33,
+      "active_clients": 11
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-02",
+      "month_number": 6,
+      "eligible_clients": 33,
+      "active_clients": 7
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-02",
+      "month_number": 7,
+      "eligible_clients": 33,
+      "active_clients": 2
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-02",
+      "month_number": 8,
+      "eligible_clients": 33,
+      "active_clients": 1
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-02",
+      "month_number": 9,
+      "eligible_clients": 33,
+      "active_clients": 10
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-02",
+      "month_number": 10,
+      "eligible_clients": 33,
+      "active_clients": 5
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-02",
+      "month_number": 11,
+      "eligible_clients": 33,
+      "active_clients": 9
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-02",
+      "month_number": 12,
+      "eligible_clients": 33,
+      "active_clients": 2
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-03",
+      "month_number": 0,
+      "eligible_clients": 38,
+      "active_clients": 38
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-03",
+      "month_number": 1,
+      "eligible_clients": 38,
+      "active_clients": 0
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-03",
+      "month_number": 2,
+      "eligible_clients": 38,
+      "active_clients": 0
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-03",
+      "month_number": 3,
+      "eligible_clients": 38,
+      "active_clients": 1
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-03",
+      "month_number": 4,
+      "eligible_clients": 38,
+      "active_clients": 6
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-03",
+      "month_number": 5,
+      "eligible_clients": 38,
+      "active_clients": 9
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-03",
+      "month_number": 6,
+      "eligible_clients": 38,
+      "active_clients": 15
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-03",
+      "month_number": 7,
+      "eligible_clients": 38,
+      "active_clients": 4
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-03",
+      "month_number": 8,
+      "eligible_clients": 38,
+      "active_clients": 0
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-03",
+      "month_number": 9,
+      "eligible_clients": 38,
+      "active_clients": 8
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-03",
+      "month_number": 10,
+      "eligible_clients": 38,
+      "active_clients": 3
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-03",
+      "month_number": 11,
+      "eligible_clients": 38,
+      "active_clients": 10
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-03",
+      "month_number": 12,
+      "eligible_clients": 38,
+      "active_clients": 7
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-04",
+      "month_number": 0,
+      "eligible_clients": 48,
+      "active_clients": 48
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-04",
+      "month_number": 1,
+      "eligible_clients": 48,
+      "active_clients": 0
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-04",
+      "month_number": 2,
+      "eligible_clients": 48,
+      "active_clients": 0
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-04",
+      "month_number": 3,
+      "eligible_clients": 48,
+      "active_clients": 1
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-04",
+      "month_number": 4,
+      "eligible_clients": 48,
+      "active_clients": 10
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-04",
+      "month_number": 5,
+      "eligible_clients": 48,
+      "active_clients": 13
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-04",
+      "month_number": 6,
+      "eligible_clients": 48,
+      "active_clients": 17
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-04",
+      "month_number": 7,
+      "eligible_clients": 48,
+      "active_clients": 3
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-04",
+      "month_number": 8,
+      "eligible_clients": 48,
+      "active_clients": 3
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-04",
+      "month_number": 9,
+      "eligible_clients": 48,
+      "active_clients": 7
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-04",
+      "month_number": 10,
+      "eligible_clients": 48,
+      "active_clients": 11
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-04",
+      "month_number": 11,
+      "eligible_clients": 48,
+      "active_clients": 6
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-04",
+      "month_number": 12,
+      "eligible_clients": 48,
+      "active_clients": 7
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-05",
+      "month_number": 0,
+      "eligible_clients": 46,
+      "active_clients": 46
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-05",
+      "month_number": 1,
+      "eligible_clients": 46,
+      "active_clients": 0
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-05",
+      "month_number": 2,
+      "eligible_clients": 46,
+      "active_clients": 0
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-05",
+      "month_number": 3,
+      "eligible_clients": 46,
+      "active_clients": 1
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-05",
+      "month_number": 4,
+      "eligible_clients": 46,
+      "active_clients": 7
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-05",
+      "month_number": 5,
+      "eligible_clients": 46,
+      "active_clients": 18
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-05",
+      "month_number": 6,
+      "eligible_clients": 46,
+      "active_clients": 15
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-05",
+      "month_number": 7,
+      "eligible_clients": 46,
+      "active_clients": 1
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-05",
+      "month_number": 8,
+      "eligible_clients": 46,
+      "active_clients": 3
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-05",
+      "month_number": 9,
+      "eligible_clients": 46,
+      "active_clients": 6
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-05",
+      "month_number": 10,
+      "eligible_clients": 46,
+      "active_clients": 11
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-05",
+      "month_number": 11,
+      "eligible_clients": 46,
+      "active_clients": 13
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-05",
+      "month_number": 12,
+      "eligible_clients": 46,
+      "active_clients": 7
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-06",
+      "month_number": 0,
+      "eligible_clients": 38,
+      "active_clients": 38
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-06",
+      "month_number": 1,
+      "eligible_clients": 38,
+      "active_clients": 0
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-06",
+      "month_number": 2,
+      "eligible_clients": 38,
+      "active_clients": 0
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-06",
+      "month_number": 3,
+      "eligible_clients": 38,
+      "active_clients": 0
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-06",
+      "month_number": 4,
+      "eligible_clients": 38,
+      "active_clients": 8
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-06",
+      "month_number": 5,
+      "eligible_clients": 38,
+      "active_clients": 7
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-06",
+      "month_number": 6,
+      "eligible_clients": 38,
+      "active_clients": 17
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-06",
+      "month_number": 7,
+      "eligible_clients": 38,
+      "active_clients": 1
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-06",
+      "month_number": 8,
+      "eligible_clients": 38,
+      "active_clients": 5
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-06",
+      "month_number": 9,
+      "eligible_clients": 38,
+      "active_clients": 3
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-06",
+      "month_number": 10,
+      "eligible_clients": 38,
+      "active_clients": 5
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-06",
+      "month_number": 11,
+      "eligible_clients": 38,
+      "active_clients": 5
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-06",
+      "month_number": 12,
+      "eligible_clients": 38,
+      "active_clients": 12
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-07",
+      "month_number": 0,
+      "eligible_clients": 45,
+      "active_clients": 45
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-07",
+      "month_number": 1,
+      "eligible_clients": 45,
+      "active_clients": 0
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-07",
+      "month_number": 2,
+      "eligible_clients": 45,
+      "active_clients": 0
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-07",
+      "month_number": 3,
+      "eligible_clients": 45,
+      "active_clients": 1
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-07",
+      "month_number": 4,
+      "eligible_clients": 45,
+      "active_clients": 5
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-07",
+      "month_number": 5,
+      "eligible_clients": 45,
+      "active_clients": 21
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-07",
+      "month_number": 6,
+      "eligible_clients": 45,
+      "active_clients": 10
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-07",
+      "month_number": 7,
+      "eligible_clients": 45,
+      "active_clients": 6
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-07",
+      "month_number": 8,
+      "eligible_clients": 45,
+      "active_clients": 0
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-07",
+      "month_number": 9,
+      "eligible_clients": 45,
+      "active_clients": 5
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-07",
+      "month_number": 10,
+      "eligible_clients": 45,
+      "active_clients": 11
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-07",
+      "month_number": 11,
+      "eligible_clients": 45,
+      "active_clients": 10
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-07",
+      "month_number": 12,
+      "eligible_clients": 45,
+      "active_clients": 7
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-08",
+      "month_number": 0,
+      "eligible_clients": 47,
+      "active_clients": 47
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-08",
+      "month_number": 1,
+      "eligible_clients": 47,
+      "active_clients": 0
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-08",
+      "month_number": 2,
+      "eligible_clients": 47,
+      "active_clients": 0
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-08",
+      "month_number": 3,
+      "eligible_clients": 47,
+      "active_clients": 2
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-08",
+      "month_number": 4,
+      "eligible_clients": 47,
+      "active_clients": 10
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-08",
+      "month_number": 5,
+      "eligible_clients": 47,
+      "active_clients": 12
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-08",
+      "month_number": 6,
+      "eligible_clients": 47,
+      "active_clients": 16
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-08",
+      "month_number": 7,
+      "eligible_clients": 47,
+      "active_clients": 2
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-08",
+      "month_number": 8,
+      "eligible_clients": 47,
+      "active_clients": 4
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-08",
+      "month_number": 9,
+      "eligible_clients": 47,
+      "active_clients": 10
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-08",
+      "month_number": 10,
+      "eligible_clients": 47,
+      "active_clients": 7
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-08",
+      "month_number": 11,
+      "eligible_clients": 47,
+      "active_clients": 10
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-09",
+      "month_number": 0,
+      "eligible_clients": 44,
+      "active_clients": 44
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-09",
+      "month_number": 1,
+      "eligible_clients": 44,
+      "active_clients": 0
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-09",
+      "month_number": 2,
+      "eligible_clients": 44,
+      "active_clients": 1
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-09",
+      "month_number": 3,
+      "eligible_clients": 44,
+      "active_clients": 4
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-09",
+      "month_number": 4,
+      "eligible_clients": 44,
+      "active_clients": 7
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-09",
+      "month_number": 5,
+      "eligible_clients": 44,
+      "active_clients": 17
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-09",
+      "month_number": 6,
+      "eligible_clients": 44,
+      "active_clients": 10
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-09",
+      "month_number": 7,
+      "eligible_clients": 44,
+      "active_clients": 5
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-09",
+      "month_number": 8,
+      "eligible_clients": 44,
+      "active_clients": 4
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-09",
+      "month_number": 9,
+      "eligible_clients": 44,
+      "active_clients": 6
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-09",
+      "month_number": 10,
+      "eligible_clients": 44,
+      "active_clients": 12
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-10",
+      "month_number": 0,
+      "eligible_clients": 50,
+      "active_clients": 50
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-10",
+      "month_number": 1,
+      "eligible_clients": 50,
+      "active_clients": 0
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-10",
+      "month_number": 2,
+      "eligible_clients": 50,
+      "active_clients": 0
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-10",
+      "month_number": 3,
+      "eligible_clients": 50,
+      "active_clients": 0
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-10",
+      "month_number": 4,
+      "eligible_clients": 50,
+      "active_clients": 12
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-10",
+      "month_number": 5,
+      "eligible_clients": 50,
+      "active_clients": 16
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-10",
+      "month_number": 6,
+      "eligible_clients": 50,
+      "active_clients": 15
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-10",
+      "month_number": 7,
+      "eligible_clients": 50,
+      "active_clients": 6
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-10",
+      "month_number": 8,
+      "eligible_clients": 50,
+      "active_clients": 0
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-10",
+      "month_number": 9,
+      "eligible_clients": 50,
+      "active_clients": 8
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-11",
+      "month_number": 0,
+      "eligible_clients": 42,
+      "active_clients": 42
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-11",
+      "month_number": 1,
+      "eligible_clients": 42,
+      "active_clients": 0
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-11",
+      "month_number": 2,
+      "eligible_clients": 42,
+      "active_clients": 0
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-11",
+      "month_number": 3,
+      "eligible_clients": 42,
+      "active_clients": 1
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-11",
+      "month_number": 4,
+      "eligible_clients": 42,
+      "active_clients": 4
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-11",
+      "month_number": 5,
+      "eligible_clients": 42,
+      "active_clients": 17
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-11",
+      "month_number": 6,
+      "eligible_clients": 42,
+      "active_clients": 13
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-11",
+      "month_number": 7,
+      "eligible_clients": 42,
+      "active_clients": 2
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-11",
+      "month_number": 8,
+      "eligible_clients": 42,
+      "active_clients": 2
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-12",
+      "month_number": 0,
+      "eligible_clients": 38,
+      "active_clients": 38
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-12",
+      "month_number": 1,
+      "eligible_clients": 38,
+      "active_clients": 0
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-12",
+      "month_number": 2,
+      "eligible_clients": 38,
+      "active_clients": 1
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-12",
+      "month_number": 3,
+      "eligible_clients": 38,
+      "active_clients": 2
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-12",
+      "month_number": 4,
+      "eligible_clients": 38,
+      "active_clients": 3
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-12",
+      "month_number": 5,
+      "eligible_clients": 38,
+      "active_clients": 13
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-12",
+      "month_number": 6,
+      "eligible_clients": 38,
+      "active_clients": 11
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2025-12",
+      "month_number": 7,
+      "eligible_clients": 38,
+      "active_clients": 5
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2026-01",
+      "month_number": 0,
+      "eligible_clients": 41,
+      "active_clients": 41
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2026-01",
+      "month_number": 1,
+      "eligible_clients": 41,
+      "active_clients": 0
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2026-01",
+      "month_number": 2,
+      "eligible_clients": 41,
+      "active_clients": 0
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2026-01",
+      "month_number": 3,
+      "eligible_clients": 41,
+      "active_clients": 4
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2026-01",
+      "month_number": 4,
+      "eligible_clients": 41,
+      "active_clients": 7
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2026-01",
+      "month_number": 5,
+      "eligible_clients": 41,
+      "active_clients": 17
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2026-01",
+      "month_number": 6,
+      "eligible_clients": 41,
+      "active_clients": 9
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2026-02",
+      "month_number": 0,
+      "eligible_clients": 38,
+      "active_clients": 38
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2026-02",
+      "month_number": 1,
+      "eligible_clients": 38,
+      "active_clients": 0
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2026-02",
+      "month_number": 2,
+      "eligible_clients": 38,
+      "active_clients": 0
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2026-02",
+      "month_number": 3,
+      "eligible_clients": 38,
+      "active_clients": 1
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2026-02",
+      "month_number": 4,
+      "eligible_clients": 38,
+      "active_clients": 7
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2026-02",
+      "month_number": 5,
+      "eligible_clients": 38,
+      "active_clients": 15
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2026-03",
+      "month_number": 0,
+      "eligible_clients": 48,
+      "active_clients": 48
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2026-03",
+      "month_number": 1,
+      "eligible_clients": 48,
+      "active_clients": 0
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2026-03",
+      "month_number": 2,
+      "eligible_clients": 48,
+      "active_clients": 0
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2026-03",
+      "month_number": 3,
+      "eligible_clients": 48,
+      "active_clients": 0
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2026-03",
+      "month_number": 4,
+      "eligible_clients": 48,
+      "active_clients": 6
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2026-04",
+      "month_number": 0,
+      "eligible_clients": 44,
+      "active_clients": 44
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2026-04",
+      "month_number": 1,
+      "eligible_clients": 44,
+      "active_clients": 0
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2026-04",
+      "month_number": 2,
+      "eligible_clients": 44,
+      "active_clients": 0
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2026-04",
+      "month_number": 3,
+      "eligible_clients": 44,
+      "active_clients": 1
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2026-05",
+      "month_number": 0,
+      "eligible_clients": 52,
+      "active_clients": 52
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2026-05",
+      "month_number": 1,
+      "eligible_clients": 52,
+      "active_clients": 0
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2026-05",
+      "month_number": 2,
+      "eligible_clients": 52,
+      "active_clients": 0
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2026-06",
+      "month_number": 0,
+      "eligible_clients": 34,
+      "active_clients": 34
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2026-06",
+      "month_number": 1,
+      "eligible_clients": 34,
+      "active_clients": 0
+    },
+    {
+      "market": "Chine",
+      "cohort_month": "2026-07",
+      "month_number": 0,
+      "eligible_clients": 46,
+      "active_clients": 46
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2024-12",
+      "month_number": 0,
+      "eligible_clients": 2,
+      "active_clients": 2
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2024-12",
+      "month_number": 1,
+      "eligible_clients": 2,
+      "active_clients": 0
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2024-12",
+      "month_number": 2,
+      "eligible_clients": 2,
+      "active_clients": 0
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2024-12",
+      "month_number": 3,
+      "eligible_clients": 2,
+      "active_clients": 1
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2024-12",
+      "month_number": 4,
+      "eligible_clients": 2,
+      "active_clients": 0
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2024-12",
+      "month_number": 5,
+      "eligible_clients": 2,
+      "active_clients": 1
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2024-12",
+      "month_number": 6,
+      "eligible_clients": 2,
+      "active_clients": 0
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2024-12",
+      "month_number": 7,
+      "eligible_clients": 2,
+      "active_clients": 0
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2024-12",
+      "month_number": 8,
+      "eligible_clients": 2,
+      "active_clients": 1
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2024-12",
+      "month_number": 9,
+      "eligible_clients": 2,
+      "active_clients": 0
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2024-12",
+      "month_number": 10,
+      "eligible_clients": 2,
+      "active_clients": 1
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2024-12",
+      "month_number": 11,
+      "eligible_clients": 2,
+      "active_clients": 0
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2024-12",
+      "month_number": 12,
+      "eligible_clients": 2,
+      "active_clients": 1
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-01",
+      "month_number": 0,
+      "eligible_clients": 11,
+      "active_clients": 11
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-01",
+      "month_number": 1,
+      "eligible_clients": 11,
+      "active_clients": 0
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-01",
+      "month_number": 2,
+      "eligible_clients": 11,
+      "active_clients": 0
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-01",
+      "month_number": 3,
+      "eligible_clients": 11,
+      "active_clients": 1
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-01",
+      "month_number": 4,
+      "eligible_clients": 11,
+      "active_clients": 2
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-01",
+      "month_number": 5,
+      "eligible_clients": 11,
+      "active_clients": 5
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-01",
+      "month_number": 6,
+      "eligible_clients": 11,
+      "active_clients": 1
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-01",
+      "month_number": 7,
+      "eligible_clients": 11,
+      "active_clients": 1
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-01",
+      "month_number": 8,
+      "eligible_clients": 11,
+      "active_clients": 3
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-01",
+      "month_number": 9,
+      "eligible_clients": 11,
+      "active_clients": 1
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-01",
+      "month_number": 10,
+      "eligible_clients": 11,
+      "active_clients": 0
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-01",
+      "month_number": 11,
+      "eligible_clients": 11,
+      "active_clients": 1
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-01",
+      "month_number": 12,
+      "eligible_clients": 11,
+      "active_clients": 1
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-02",
+      "month_number": 0,
+      "eligible_clients": 31,
+      "active_clients": 31
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-02",
+      "month_number": 1,
+      "eligible_clients": 31,
+      "active_clients": 0
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-02",
+      "month_number": 2,
+      "eligible_clients": 31,
+      "active_clients": 0
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-02",
+      "month_number": 3,
+      "eligible_clients": 31,
+      "active_clients": 5
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-02",
+      "month_number": 4,
+      "eligible_clients": 31,
+      "active_clients": 5
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-02",
+      "month_number": 5,
+      "eligible_clients": 31,
+      "active_clients": 12
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-02",
+      "month_number": 6,
+      "eligible_clients": 31,
+      "active_clients": 5
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-02",
+      "month_number": 7,
+      "eligible_clients": 31,
+      "active_clients": 5
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-02",
+      "month_number": 8,
+      "eligible_clients": 31,
+      "active_clients": 2
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-02",
+      "month_number": 9,
+      "eligible_clients": 31,
+      "active_clients": 4
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-02",
+      "month_number": 10,
+      "eligible_clients": 31,
+      "active_clients": 10
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-02",
+      "month_number": 11,
+      "eligible_clients": 31,
+      "active_clients": 4
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-02",
+      "month_number": 12,
+      "eligible_clients": 31,
+      "active_clients": 2
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-03",
+      "month_number": 0,
+      "eligible_clients": 41,
+      "active_clients": 41
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-03",
+      "month_number": 1,
+      "eligible_clients": 41,
+      "active_clients": 0
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-03",
+      "month_number": 2,
+      "eligible_clients": 41,
+      "active_clients": 0
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-03",
+      "month_number": 3,
+      "eligible_clients": 41,
+      "active_clients": 3
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-03",
+      "month_number": 4,
+      "eligible_clients": 41,
+      "active_clients": 4
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-03",
+      "month_number": 5,
+      "eligible_clients": 41,
+      "active_clients": 14
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-03",
+      "month_number": 6,
+      "eligible_clients": 41,
+      "active_clients": 14
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-03",
+      "month_number": 7,
+      "eligible_clients": 41,
+      "active_clients": 3
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-03",
+      "month_number": 8,
+      "eligible_clients": 41,
+      "active_clients": 3
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-03",
+      "month_number": 9,
+      "eligible_clients": 41,
+      "active_clients": 7
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-03",
+      "month_number": 10,
+      "eligible_clients": 41,
+      "active_clients": 3
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-03",
+      "month_number": 11,
+      "eligible_clients": 41,
+      "active_clients": 7
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-03",
+      "month_number": 12,
+      "eligible_clients": 41,
+      "active_clients": 9
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-04",
+      "month_number": 0,
+      "eligible_clients": 54,
+      "active_clients": 54
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-04",
+      "month_number": 1,
+      "eligible_clients": 54,
+      "active_clients": 0
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-04",
+      "month_number": 2,
+      "eligible_clients": 54,
+      "active_clients": 0
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-04",
+      "month_number": 3,
+      "eligible_clients": 54,
+      "active_clients": 1
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-04",
+      "month_number": 4,
+      "eligible_clients": 54,
+      "active_clients": 10
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-04",
+      "month_number": 5,
+      "eligible_clients": 54,
+      "active_clients": 16
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-04",
+      "month_number": 6,
+      "eligible_clients": 54,
+      "active_clients": 16
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-04",
+      "month_number": 7,
+      "eligible_clients": 54,
+      "active_clients": 5
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-04",
+      "month_number": 8,
+      "eligible_clients": 54,
+      "active_clients": 2
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-04",
+      "month_number": 9,
+      "eligible_clients": 54,
+      "active_clients": 7
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-04",
+      "month_number": 10,
+      "eligible_clients": 54,
+      "active_clients": 11
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-04",
+      "month_number": 11,
+      "eligible_clients": 54,
+      "active_clients": 14
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-04",
+      "month_number": 12,
+      "eligible_clients": 54,
+      "active_clients": 8
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-05",
+      "month_number": 0,
+      "eligible_clients": 46,
+      "active_clients": 46
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-05",
+      "month_number": 1,
+      "eligible_clients": 46,
+      "active_clients": 0
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-05",
+      "month_number": 2,
+      "eligible_clients": 46,
+      "active_clients": 0
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-05",
+      "month_number": 3,
+      "eligible_clients": 46,
+      "active_clients": 2
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-05",
+      "month_number": 4,
+      "eligible_clients": 46,
+      "active_clients": 4
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-05",
+      "month_number": 5,
+      "eligible_clients": 46,
+      "active_clients": 19
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-05",
+      "month_number": 6,
+      "eligible_clients": 46,
+      "active_clients": 11
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-05",
+      "month_number": 7,
+      "eligible_clients": 46,
+      "active_clients": 4
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-05",
+      "month_number": 8,
+      "eligible_clients": 46,
+      "active_clients": 1
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-05",
+      "month_number": 9,
+      "eligible_clients": 46,
+      "active_clients": 5
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-05",
+      "month_number": 10,
+      "eligible_clients": 46,
+      "active_clients": 8
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-05",
+      "month_number": 11,
+      "eligible_clients": 46,
+      "active_clients": 8
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-05",
+      "month_number": 12,
+      "eligible_clients": 46,
+      "active_clients": 9
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-06",
+      "month_number": 0,
+      "eligible_clients": 47,
+      "active_clients": 47
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-06",
+      "month_number": 1,
+      "eligible_clients": 47,
+      "active_clients": 0
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-06",
+      "month_number": 2,
+      "eligible_clients": 47,
+      "active_clients": 0
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-06",
+      "month_number": 3,
+      "eligible_clients": 47,
+      "active_clients": 1
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-06",
+      "month_number": 4,
+      "eligible_clients": 47,
+      "active_clients": 5
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-06",
+      "month_number": 5,
+      "eligible_clients": 47,
+      "active_clients": 15
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-06",
+      "month_number": 6,
+      "eligible_clients": 47,
+      "active_clients": 18
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-06",
+      "month_number": 7,
+      "eligible_clients": 47,
+      "active_clients": 4
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-06",
+      "month_number": 8,
+      "eligible_clients": 47,
+      "active_clients": 1
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-06",
+      "month_number": 9,
+      "eligible_clients": 47,
+      "active_clients": 2
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-06",
+      "month_number": 10,
+      "eligible_clients": 47,
+      "active_clients": 11
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-06",
+      "month_number": 11,
+      "eligible_clients": 47,
+      "active_clients": 15
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-06",
+      "month_number": 12,
+      "eligible_clients": 47,
+      "active_clients": 8
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-07",
+      "month_number": 0,
+      "eligible_clients": 42,
+      "active_clients": 42
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-07",
+      "month_number": 1,
+      "eligible_clients": 42,
+      "active_clients": 1
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-07",
+      "month_number": 2,
+      "eligible_clients": 42,
+      "active_clients": 0
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-07",
+      "month_number": 3,
+      "eligible_clients": 42,
+      "active_clients": 2
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-07",
+      "month_number": 4,
+      "eligible_clients": 42,
+      "active_clients": 4
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-07",
+      "month_number": 5,
+      "eligible_clients": 42,
+      "active_clients": 15
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-07",
+      "month_number": 6,
+      "eligible_clients": 42,
+      "active_clients": 14
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-07",
+      "month_number": 7,
+      "eligible_clients": 42,
+      "active_clients": 1
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-07",
+      "month_number": 8,
+      "eligible_clients": 42,
+      "active_clients": 2
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-07",
+      "month_number": 9,
+      "eligible_clients": 42,
+      "active_clients": 2
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-07",
+      "month_number": 10,
+      "eligible_clients": 42,
+      "active_clients": 10
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-07",
+      "month_number": 11,
+      "eligible_clients": 42,
+      "active_clients": 6
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-07",
+      "month_number": 12,
+      "eligible_clients": 42,
+      "active_clients": 8
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-08",
+      "month_number": 0,
+      "eligible_clients": 58,
+      "active_clients": 58
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-08",
+      "month_number": 1,
+      "eligible_clients": 58,
+      "active_clients": 0
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-08",
+      "month_number": 2,
+      "eligible_clients": 58,
+      "active_clients": 1
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-08",
+      "month_number": 3,
+      "eligible_clients": 58,
+      "active_clients": 1
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-08",
+      "month_number": 4,
+      "eligible_clients": 58,
+      "active_clients": 10
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-08",
+      "month_number": 5,
+      "eligible_clients": 58,
+      "active_clients": 19
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-08",
+      "month_number": 6,
+      "eligible_clients": 58,
+      "active_clients": 16
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-08",
+      "month_number": 7,
+      "eligible_clients": 58,
+      "active_clients": 8
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-08",
+      "month_number": 8,
+      "eligible_clients": 58,
+      "active_clients": 4
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-08",
+      "month_number": 9,
+      "eligible_clients": 58,
+      "active_clients": 6
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-08",
+      "month_number": 10,
+      "eligible_clients": 58,
+      "active_clients": 13
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-08",
+      "month_number": 11,
+      "eligible_clients": 58,
+      "active_clients": 14
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-09",
+      "month_number": 0,
+      "eligible_clients": 40,
+      "active_clients": 40
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-09",
+      "month_number": 1,
+      "eligible_clients": 40,
+      "active_clients": 0
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-09",
+      "month_number": 2,
+      "eligible_clients": 40,
+      "active_clients": 0
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-09",
+      "month_number": 3,
+      "eligible_clients": 40,
+      "active_clients": 1
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-09",
+      "month_number": 4,
+      "eligible_clients": 40,
+      "active_clients": 9
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-09",
+      "month_number": 5,
+      "eligible_clients": 40,
+      "active_clients": 11
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-09",
+      "month_number": 6,
+      "eligible_clients": 40,
+      "active_clients": 16
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-09",
+      "month_number": 7,
+      "eligible_clients": 40,
+      "active_clients": 1
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-09",
+      "month_number": 8,
+      "eligible_clients": 40,
+      "active_clients": 4
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-09",
+      "month_number": 9,
+      "eligible_clients": 40,
+      "active_clients": 4
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-09",
+      "month_number": 10,
+      "eligible_clients": 40,
+      "active_clients": 12
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-10",
+      "month_number": 0,
+      "eligible_clients": 42,
+      "active_clients": 42
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-10",
+      "month_number": 1,
+      "eligible_clients": 42,
+      "active_clients": 0
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-10",
+      "month_number": 2,
+      "eligible_clients": 42,
+      "active_clients": 0
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-10",
+      "month_number": 3,
+      "eligible_clients": 42,
+      "active_clients": 1
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-10",
+      "month_number": 4,
+      "eligible_clients": 42,
+      "active_clients": 3
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-10",
+      "month_number": 5,
+      "eligible_clients": 42,
+      "active_clients": 12
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-10",
+      "month_number": 6,
+      "eligible_clients": 42,
+      "active_clients": 16
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-10",
+      "month_number": 7,
+      "eligible_clients": 42,
+      "active_clients": 4
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-10",
+      "month_number": 8,
+      "eligible_clients": 42,
+      "active_clients": 1
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-10",
+      "month_number": 9,
+      "eligible_clients": 42,
+      "active_clients": 6
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-11",
+      "month_number": 0,
+      "eligible_clients": 36,
+      "active_clients": 36
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-11",
+      "month_number": 1,
+      "eligible_clients": 36,
+      "active_clients": 0
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-11",
+      "month_number": 2,
+      "eligible_clients": 36,
+      "active_clients": 0
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-11",
+      "month_number": 3,
+      "eligible_clients": 36,
+      "active_clients": 0
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-11",
+      "month_number": 4,
+      "eligible_clients": 36,
+      "active_clients": 5
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-11",
+      "month_number": 5,
+      "eligible_clients": 36,
+      "active_clients": 13
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-11",
+      "month_number": 6,
+      "eligible_clients": 36,
+      "active_clients": 10
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-11",
+      "month_number": 7,
+      "eligible_clients": 36,
+      "active_clients": 4
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-11",
+      "month_number": 8,
+      "eligible_clients": 36,
+      "active_clients": 2
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-12",
+      "month_number": 0,
+      "eligible_clients": 50,
+      "active_clients": 50
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-12",
+      "month_number": 1,
+      "eligible_clients": 50,
+      "active_clients": 0
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-12",
+      "month_number": 2,
+      "eligible_clients": 50,
+      "active_clients": 0
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-12",
+      "month_number": 3,
+      "eligible_clients": 50,
+      "active_clients": 1
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-12",
+      "month_number": 4,
+      "eligible_clients": 50,
+      "active_clients": 8
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-12",
+      "month_number": 5,
+      "eligible_clients": 50,
+      "active_clients": 17
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-12",
+      "month_number": 6,
+      "eligible_clients": 50,
+      "active_clients": 17
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2025-12",
+      "month_number": 7,
+      "eligible_clients": 50,
+      "active_clients": 3
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2026-01",
+      "month_number": 0,
+      "eligible_clients": 51,
+      "active_clients": 51
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2026-01",
+      "month_number": 1,
+      "eligible_clients": 51,
+      "active_clients": 0
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2026-01",
+      "month_number": 2,
+      "eligible_clients": 51,
+      "active_clients": 0
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2026-01",
+      "month_number": 3,
+      "eligible_clients": 51,
+      "active_clients": 2
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2026-01",
+      "month_number": 4,
+      "eligible_clients": 51,
+      "active_clients": 5
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2026-01",
+      "month_number": 5,
+      "eligible_clients": 51,
+      "active_clients": 16
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2026-01",
+      "month_number": 6,
+      "eligible_clients": 51,
+      "active_clients": 16
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2026-02",
+      "month_number": 0,
+      "eligible_clients": 64,
+      "active_clients": 64
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2026-02",
+      "month_number": 1,
+      "eligible_clients": 64,
+      "active_clients": 0
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2026-02",
+      "month_number": 2,
+      "eligible_clients": 64,
+      "active_clients": 0
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2026-02",
+      "month_number": 3,
+      "eligible_clients": 64,
+      "active_clients": 4
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2026-02",
+      "month_number": 4,
+      "eligible_clients": 64,
+      "active_clients": 14
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2026-02",
+      "month_number": 5,
+      "eligible_clients": 64,
+      "active_clients": 25
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2026-03",
+      "month_number": 0,
+      "eligible_clients": 64,
+      "active_clients": 64
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2026-03",
+      "month_number": 1,
+      "eligible_clients": 64,
+      "active_clients": 0
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2026-03",
+      "month_number": 2,
+      "eligible_clients": 64,
+      "active_clients": 0
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2026-03",
+      "month_number": 3,
+      "eligible_clients": 64,
+      "active_clients": 2
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2026-03",
+      "month_number": 4,
+      "eligible_clients": 64,
+      "active_clients": 9
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2026-04",
+      "month_number": 0,
+      "eligible_clients": 50,
+      "active_clients": 50
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2026-04",
+      "month_number": 1,
+      "eligible_clients": 50,
+      "active_clients": 0
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2026-04",
+      "month_number": 2,
+      "eligible_clients": 50,
+      "active_clients": 1
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2026-04",
+      "month_number": 3,
+      "eligible_clients": 50,
+      "active_clients": 3
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2026-05",
+      "month_number": 0,
+      "eligible_clients": 51,
+      "active_clients": 51
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2026-05",
+      "month_number": 1,
+      "eligible_clients": 51,
+      "active_clients": 0
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2026-05",
+      "month_number": 2,
+      "eligible_clients": 51,
+      "active_clients": 0
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2026-06",
+      "month_number": 0,
+      "eligible_clients": 48,
+      "active_clients": 48
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2026-06",
+      "month_number": 1,
+      "eligible_clients": 48,
+      "active_clients": 0
+    },
+    {
+      "market": "France (siège)",
+      "cohort_month": "2026-07",
+      "month_number": 0,
+      "eligible_clients": 47,
+      "active_clients": 47
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-01",
+      "month_number": 0,
+      "eligible_clients": 8,
+      "active_clients": 8
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-01",
+      "month_number": 1,
+      "eligible_clients": 8,
+      "active_clients": 0
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-01",
+      "month_number": 2,
+      "eligible_clients": 8,
+      "active_clients": 0
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-01",
+      "month_number": 3,
+      "eligible_clients": 8,
+      "active_clients": 0
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-01",
+      "month_number": 4,
+      "eligible_clients": 8,
+      "active_clients": 2
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-01",
+      "month_number": 5,
+      "eligible_clients": 8,
+      "active_clients": 0
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-01",
+      "month_number": 6,
+      "eligible_clients": 8,
+      "active_clients": 3
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-01",
+      "month_number": 7,
+      "eligible_clients": 8,
+      "active_clients": 1
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-01",
+      "month_number": 8,
+      "eligible_clients": 8,
+      "active_clients": 2
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-01",
+      "month_number": 9,
+      "eligible_clients": 8,
+      "active_clients": 0
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-01",
+      "month_number": 10,
+      "eligible_clients": 8,
+      "active_clients": 0
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-01",
+      "month_number": 11,
+      "eligible_clients": 8,
+      "active_clients": 2
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-01",
+      "month_number": 12,
+      "eligible_clients": 8,
+      "active_clients": 3
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-02",
+      "month_number": 0,
+      "eligible_clients": 22,
+      "active_clients": 22
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-02",
+      "month_number": 1,
+      "eligible_clients": 22,
+      "active_clients": 0
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-02",
+      "month_number": 2,
+      "eligible_clients": 22,
+      "active_clients": 1
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-02",
+      "month_number": 3,
+      "eligible_clients": 22,
+      "active_clients": 2
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-02",
+      "month_number": 4,
+      "eligible_clients": 22,
+      "active_clients": 4
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-02",
+      "month_number": 5,
+      "eligible_clients": 22,
+      "active_clients": 6
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-02",
+      "month_number": 6,
+      "eligible_clients": 22,
+      "active_clients": 7
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-02",
+      "month_number": 7,
+      "eligible_clients": 22,
+      "active_clients": 4
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-02",
+      "month_number": 8,
+      "eligible_clients": 22,
+      "active_clients": 3
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-02",
+      "month_number": 9,
+      "eligible_clients": 22,
+      "active_clients": 4
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-02",
+      "month_number": 10,
+      "eligible_clients": 22,
+      "active_clients": 3
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-02",
+      "month_number": 11,
+      "eligible_clients": 22,
+      "active_clients": 5
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-02",
+      "month_number": 12,
+      "eligible_clients": 22,
+      "active_clients": 6
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-03",
+      "month_number": 0,
+      "eligible_clients": 31,
+      "active_clients": 31
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-03",
+      "month_number": 1,
+      "eligible_clients": 31,
+      "active_clients": 0
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-03",
+      "month_number": 2,
+      "eligible_clients": 31,
+      "active_clients": 0
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-03",
+      "month_number": 3,
+      "eligible_clients": 31,
+      "active_clients": 1
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-03",
+      "month_number": 4,
+      "eligible_clients": 31,
+      "active_clients": 6
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-03",
+      "month_number": 5,
+      "eligible_clients": 31,
+      "active_clients": 11
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-03",
+      "month_number": 6,
+      "eligible_clients": 31,
+      "active_clients": 10
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-03",
+      "month_number": 7,
+      "eligible_clients": 31,
+      "active_clients": 4
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-03",
+      "month_number": 8,
+      "eligible_clients": 31,
+      "active_clients": 2
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-03",
+      "month_number": 9,
+      "eligible_clients": 31,
+      "active_clients": 7
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-03",
+      "month_number": 10,
+      "eligible_clients": 31,
+      "active_clients": 6
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-03",
+      "month_number": 11,
+      "eligible_clients": 31,
+      "active_clients": 6
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-03",
+      "month_number": 12,
+      "eligible_clients": 31,
+      "active_clients": 5
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-04",
+      "month_number": 0,
+      "eligible_clients": 18,
+      "active_clients": 18
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-04",
+      "month_number": 1,
+      "eligible_clients": 18,
+      "active_clients": 0
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-04",
+      "month_number": 2,
+      "eligible_clients": 18,
+      "active_clients": 0
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-04",
+      "month_number": 3,
+      "eligible_clients": 18,
+      "active_clients": 2
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-04",
+      "month_number": 4,
+      "eligible_clients": 18,
+      "active_clients": 6
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-04",
+      "month_number": 5,
+      "eligible_clients": 18,
+      "active_clients": 8
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-04",
+      "month_number": 6,
+      "eligible_clients": 18,
+      "active_clients": 3
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-04",
+      "month_number": 7,
+      "eligible_clients": 18,
+      "active_clients": 0
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-04",
+      "month_number": 8,
+      "eligible_clients": 18,
+      "active_clients": 5
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-04",
+      "month_number": 9,
+      "eligible_clients": 18,
+      "active_clients": 4
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-04",
+      "month_number": 10,
+      "eligible_clients": 18,
+      "active_clients": 1
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-04",
+      "month_number": 11,
+      "eligible_clients": 18,
+      "active_clients": 6
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-04",
+      "month_number": 12,
+      "eligible_clients": 18,
+      "active_clients": 4
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-05",
+      "month_number": 0,
+      "eligible_clients": 29,
+      "active_clients": 29
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-05",
+      "month_number": 1,
+      "eligible_clients": 29,
+      "active_clients": 0
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-05",
+      "month_number": 2,
+      "eligible_clients": 29,
+      "active_clients": 0
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-05",
+      "month_number": 3,
+      "eligible_clients": 29,
+      "active_clients": 1
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-05",
+      "month_number": 4,
+      "eligible_clients": 29,
+      "active_clients": 6
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-05",
+      "month_number": 5,
+      "eligible_clients": 29,
+      "active_clients": 12
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-05",
+      "month_number": 6,
+      "eligible_clients": 29,
+      "active_clients": 5
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-05",
+      "month_number": 7,
+      "eligible_clients": 29,
+      "active_clients": 2
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-05",
+      "month_number": 8,
+      "eligible_clients": 29,
+      "active_clients": 4
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-05",
+      "month_number": 9,
+      "eligible_clients": 29,
+      "active_clients": 3
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-05",
+      "month_number": 10,
+      "eligible_clients": 29,
+      "active_clients": 6
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-05",
+      "month_number": 11,
+      "eligible_clients": 29,
+      "active_clients": 6
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-05",
+      "month_number": 12,
+      "eligible_clients": 29,
+      "active_clients": 8
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-06",
+      "month_number": 0,
+      "eligible_clients": 33,
+      "active_clients": 33
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-06",
+      "month_number": 1,
+      "eligible_clients": 33,
+      "active_clients": 0
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-06",
+      "month_number": 2,
+      "eligible_clients": 33,
+      "active_clients": 0
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-06",
+      "month_number": 3,
+      "eligible_clients": 33,
+      "active_clients": 1
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-06",
+      "month_number": 4,
+      "eligible_clients": 33,
+      "active_clients": 3
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-06",
+      "month_number": 5,
+      "eligible_clients": 33,
+      "active_clients": 15
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-06",
+      "month_number": 6,
+      "eligible_clients": 33,
+      "active_clients": 8
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-06",
+      "month_number": 7,
+      "eligible_clients": 33,
+      "active_clients": 4
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-06",
+      "month_number": 8,
+      "eligible_clients": 33,
+      "active_clients": 0
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-06",
+      "month_number": 9,
+      "eligible_clients": 33,
+      "active_clients": 8
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-06",
+      "month_number": 10,
+      "eligible_clients": 33,
+      "active_clients": 8
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-06",
+      "month_number": 11,
+      "eligible_clients": 33,
+      "active_clients": 7
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-06",
+      "month_number": 12,
+      "eligible_clients": 33,
+      "active_clients": 6
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-07",
+      "month_number": 0,
+      "eligible_clients": 26,
+      "active_clients": 26
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-07",
+      "month_number": 1,
+      "eligible_clients": 26,
+      "active_clients": 0
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-07",
+      "month_number": 2,
+      "eligible_clients": 26,
+      "active_clients": 1
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-07",
+      "month_number": 3,
+      "eligible_clients": 26,
+      "active_clients": 0
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-07",
+      "month_number": 4,
+      "eligible_clients": 26,
+      "active_clients": 1
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-07",
+      "month_number": 5,
+      "eligible_clients": 26,
+      "active_clients": 9
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-07",
+      "month_number": 6,
+      "eligible_clients": 26,
+      "active_clients": 12
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-07",
+      "month_number": 7,
+      "eligible_clients": 26,
+      "active_clients": 1
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-07",
+      "month_number": 8,
+      "eligible_clients": 26,
+      "active_clients": 0
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-07",
+      "month_number": 9,
+      "eligible_clients": 26,
+      "active_clients": 3
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-07",
+      "month_number": 10,
+      "eligible_clients": 26,
+      "active_clients": 6
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-07",
+      "month_number": 11,
+      "eligible_clients": 26,
+      "active_clients": 9
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-07",
+      "month_number": 12,
+      "eligible_clients": 26,
+      "active_clients": 5
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-08",
+      "month_number": 0,
+      "eligible_clients": 25,
+      "active_clients": 25
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-08",
+      "month_number": 1,
+      "eligible_clients": 25,
+      "active_clients": 0
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-08",
+      "month_number": 2,
+      "eligible_clients": 25,
+      "active_clients": 0
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-08",
+      "month_number": 3,
+      "eligible_clients": 25,
+      "active_clients": 0
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-08",
+      "month_number": 4,
+      "eligible_clients": 25,
+      "active_clients": 4
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-08",
+      "month_number": 5,
+      "eligible_clients": 25,
+      "active_clients": 8
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-08",
+      "month_number": 6,
+      "eligible_clients": 25,
+      "active_clients": 7
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-08",
+      "month_number": 7,
+      "eligible_clients": 25,
+      "active_clients": 3
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-08",
+      "month_number": 8,
+      "eligible_clients": 25,
+      "active_clients": 2
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-08",
+      "month_number": 9,
+      "eligible_clients": 25,
+      "active_clients": 4
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-08",
+      "month_number": 10,
+      "eligible_clients": 25,
+      "active_clients": 2
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-08",
+      "month_number": 11,
+      "eligible_clients": 25,
+      "active_clients": 7
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-09",
+      "month_number": 0,
+      "eligible_clients": 27,
+      "active_clients": 27
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-09",
+      "month_number": 1,
+      "eligible_clients": 27,
+      "active_clients": 0
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-09",
+      "month_number": 2,
+      "eligible_clients": 27,
+      "active_clients": 0
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-09",
+      "month_number": 3,
+      "eligible_clients": 27,
+      "active_clients": 0
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-09",
+      "month_number": 4,
+      "eligible_clients": 27,
+      "active_clients": 5
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-09",
+      "month_number": 5,
+      "eligible_clients": 27,
+      "active_clients": 8
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-09",
+      "month_number": 6,
+      "eligible_clients": 27,
+      "active_clients": 7
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-09",
+      "month_number": 7,
+      "eligible_clients": 27,
+      "active_clients": 3
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-09",
+      "month_number": 8,
+      "eligible_clients": 27,
+      "active_clients": 1
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-09",
+      "month_number": 9,
+      "eligible_clients": 27,
+      "active_clients": 5
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-09",
+      "month_number": 10,
+      "eligible_clients": 27,
+      "active_clients": 4
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-10",
+      "month_number": 0,
+      "eligible_clients": 33,
+      "active_clients": 33
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-10",
+      "month_number": 1,
+      "eligible_clients": 33,
+      "active_clients": 0
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-10",
+      "month_number": 2,
+      "eligible_clients": 33,
+      "active_clients": 1
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-10",
+      "month_number": 3,
+      "eligible_clients": 33,
+      "active_clients": 3
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-10",
+      "month_number": 4,
+      "eligible_clients": 33,
+      "active_clients": 7
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-10",
+      "month_number": 5,
+      "eligible_clients": 33,
+      "active_clients": 12
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-10",
+      "month_number": 6,
+      "eligible_clients": 33,
+      "active_clients": 10
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-10",
+      "month_number": 7,
+      "eligible_clients": 33,
+      "active_clients": 2
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-10",
+      "month_number": 8,
+      "eligible_clients": 33,
+      "active_clients": 5
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-10",
+      "month_number": 9,
+      "eligible_clients": 33,
+      "active_clients": 4
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-11",
+      "month_number": 0,
+      "eligible_clients": 29,
+      "active_clients": 29
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-11",
+      "month_number": 1,
+      "eligible_clients": 29,
+      "active_clients": 0
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-11",
+      "month_number": 2,
+      "eligible_clients": 29,
+      "active_clients": 0
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-11",
+      "month_number": 3,
+      "eligible_clients": 29,
+      "active_clients": 2
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-11",
+      "month_number": 4,
+      "eligible_clients": 29,
+      "active_clients": 4
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-11",
+      "month_number": 5,
+      "eligible_clients": 29,
+      "active_clients": 9
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-11",
+      "month_number": 6,
+      "eligible_clients": 29,
+      "active_clients": 11
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-11",
+      "month_number": 7,
+      "eligible_clients": 29,
+      "active_clients": 2
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-11",
+      "month_number": 8,
+      "eligible_clients": 29,
+      "active_clients": 0
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-12",
+      "month_number": 0,
+      "eligible_clients": 32,
+      "active_clients": 32
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-12",
+      "month_number": 1,
+      "eligible_clients": 32,
+      "active_clients": 0
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-12",
+      "month_number": 2,
+      "eligible_clients": 32,
+      "active_clients": 0
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-12",
+      "month_number": 3,
+      "eligible_clients": 32,
+      "active_clients": 1
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-12",
+      "month_number": 4,
+      "eligible_clients": 32,
+      "active_clients": 7
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-12",
+      "month_number": 5,
+      "eligible_clients": 32,
+      "active_clients": 13
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-12",
+      "month_number": 6,
+      "eligible_clients": 32,
+      "active_clients": 7
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2025-12",
+      "month_number": 7,
+      "eligible_clients": 32,
+      "active_clients": 1
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2026-01",
+      "month_number": 0,
+      "eligible_clients": 40,
+      "active_clients": 40
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2026-01",
+      "month_number": 1,
+      "eligible_clients": 40,
+      "active_clients": 0
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2026-01",
+      "month_number": 2,
+      "eligible_clients": 40,
+      "active_clients": 0
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2026-01",
+      "month_number": 3,
+      "eligible_clients": 40,
+      "active_clients": 1
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2026-01",
+      "month_number": 4,
+      "eligible_clients": 40,
+      "active_clients": 6
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2026-01",
+      "month_number": 5,
+      "eligible_clients": 40,
+      "active_clients": 18
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2026-01",
+      "month_number": 6,
+      "eligible_clients": 40,
+      "active_clients": 9
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2026-02",
+      "month_number": 0,
+      "eligible_clients": 19,
+      "active_clients": 19
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2026-02",
+      "month_number": 1,
+      "eligible_clients": 19,
+      "active_clients": 0
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2026-02",
+      "month_number": 2,
+      "eligible_clients": 19,
+      "active_clients": 0
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2026-02",
+      "month_number": 3,
+      "eligible_clients": 19,
+      "active_clients": 0
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2026-02",
+      "month_number": 4,
+      "eligible_clients": 19,
+      "active_clients": 4
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2026-02",
+      "month_number": 5,
+      "eligible_clients": 19,
+      "active_clients": 6
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2026-03",
+      "month_number": 0,
+      "eligible_clients": 27,
+      "active_clients": 27
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2026-03",
+      "month_number": 1,
+      "eligible_clients": 27,
+      "active_clients": 0
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2026-03",
+      "month_number": 2,
+      "eligible_clients": 27,
+      "active_clients": 0
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2026-03",
+      "month_number": 3,
+      "eligible_clients": 27,
+      "active_clients": 0
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2026-03",
+      "month_number": 4,
+      "eligible_clients": 27,
+      "active_clients": 5
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2026-04",
+      "month_number": 0,
+      "eligible_clients": 32,
+      "active_clients": 32
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2026-04",
+      "month_number": 1,
+      "eligible_clients": 32,
+      "active_clients": 0
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2026-04",
+      "month_number": 2,
+      "eligible_clients": 32,
+      "active_clients": 0
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2026-04",
+      "month_number": 3,
+      "eligible_clients": 32,
+      "active_clients": 0
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2026-05",
+      "month_number": 0,
+      "eligible_clients": 25,
+      "active_clients": 25
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2026-05",
+      "month_number": 1,
+      "eligible_clients": 25,
+      "active_clients": 0
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2026-05",
+      "month_number": 2,
+      "eligible_clients": 25,
+      "active_clients": 0
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2026-06",
+      "month_number": 0,
+      "eligible_clients": 33,
+      "active_clients": 33
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2026-06",
+      "month_number": 1,
+      "eligible_clients": 33,
+      "active_clients": 0
+    },
+    {
+      "market": "Japon",
+      "cohort_month": "2026-07",
+      "month_number": 0,
+      "eligible_clients": 28,
+      "active_clients": 28
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2024-12",
+      "month_number": 0,
+      "eligible_clients": 1,
+      "active_clients": 1
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2024-12",
+      "month_number": 1,
+      "eligible_clients": 1,
+      "active_clients": 0
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2024-12",
+      "month_number": 2,
+      "eligible_clients": 1,
+      "active_clients": 0
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2024-12",
+      "month_number": 3,
+      "eligible_clients": 1,
+      "active_clients": 0
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2024-12",
+      "month_number": 4,
+      "eligible_clients": 1,
+      "active_clients": 1
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2024-12",
+      "month_number": 5,
+      "eligible_clients": 1,
+      "active_clients": 0
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2024-12",
+      "month_number": 6,
+      "eligible_clients": 1,
+      "active_clients": 0
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2024-12",
+      "month_number": 7,
+      "eligible_clients": 1,
+      "active_clients": 1
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2024-12",
+      "month_number": 8,
+      "eligible_clients": 1,
+      "active_clients": 0
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2024-12",
+      "month_number": 9,
+      "eligible_clients": 1,
+      "active_clients": 0
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2024-12",
+      "month_number": 10,
+      "eligible_clients": 1,
+      "active_clients": 0
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2024-12",
+      "month_number": 11,
+      "eligible_clients": 1,
+      "active_clients": 1
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2024-12",
+      "month_number": 12,
+      "eligible_clients": 1,
+      "active_clients": 0
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-01",
+      "month_number": 0,
+      "eligible_clients": 10,
+      "active_clients": 10
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-01",
+      "month_number": 1,
+      "eligible_clients": 10,
+      "active_clients": 0
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-01",
+      "month_number": 2,
+      "eligible_clients": 10,
+      "active_clients": 0
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-01",
+      "month_number": 3,
+      "eligible_clients": 10,
+      "active_clients": 1
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-01",
+      "month_number": 4,
+      "eligible_clients": 10,
+      "active_clients": 2
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-01",
+      "month_number": 5,
+      "eligible_clients": 10,
+      "active_clients": 2
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-01",
+      "month_number": 6,
+      "eligible_clients": 10,
+      "active_clients": 2
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-01",
+      "month_number": 7,
+      "eligible_clients": 10,
+      "active_clients": 1
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-01",
+      "month_number": 8,
+      "eligible_clients": 10,
+      "active_clients": 0
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-01",
+      "month_number": 9,
+      "eligible_clients": 10,
+      "active_clients": 2
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-01",
+      "month_number": 10,
+      "eligible_clients": 10,
+      "active_clients": 2
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-01",
+      "month_number": 11,
+      "eligible_clients": 10,
+      "active_clients": 2
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-01",
+      "month_number": 12,
+      "eligible_clients": 10,
+      "active_clients": 2
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-02",
+      "month_number": 0,
+      "eligible_clients": 19,
+      "active_clients": 19
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-02",
+      "month_number": 1,
+      "eligible_clients": 19,
+      "active_clients": 0
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-02",
+      "month_number": 2,
+      "eligible_clients": 19,
+      "active_clients": 1
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-02",
+      "month_number": 3,
+      "eligible_clients": 19,
+      "active_clients": 2
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-02",
+      "month_number": 4,
+      "eligible_clients": 19,
+      "active_clients": 5
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-02",
+      "month_number": 5,
+      "eligible_clients": 19,
+      "active_clients": 6
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-02",
+      "month_number": 6,
+      "eligible_clients": 19,
+      "active_clients": 5
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-02",
+      "month_number": 7,
+      "eligible_clients": 19,
+      "active_clients": 3
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-02",
+      "month_number": 8,
+      "eligible_clients": 19,
+      "active_clients": 1
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-02",
+      "month_number": 9,
+      "eligible_clients": 19,
+      "active_clients": 2
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-02",
+      "month_number": 10,
+      "eligible_clients": 19,
+      "active_clients": 4
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-02",
+      "month_number": 11,
+      "eligible_clients": 19,
+      "active_clients": 6
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-02",
+      "month_number": 12,
+      "eligible_clients": 19,
+      "active_clients": 5
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-03",
+      "month_number": 0,
+      "eligible_clients": 29,
+      "active_clients": 29
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-03",
+      "month_number": 1,
+      "eligible_clients": 29,
+      "active_clients": 0
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-03",
+      "month_number": 2,
+      "eligible_clients": 29,
+      "active_clients": 0
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-03",
+      "month_number": 3,
+      "eligible_clients": 29,
+      "active_clients": 2
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-03",
+      "month_number": 4,
+      "eligible_clients": 29,
+      "active_clients": 5
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-03",
+      "month_number": 5,
+      "eligible_clients": 29,
+      "active_clients": 9
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-03",
+      "month_number": 6,
+      "eligible_clients": 29,
+      "active_clients": 7
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-03",
+      "month_number": 7,
+      "eligible_clients": 29,
+      "active_clients": 2
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-03",
+      "month_number": 8,
+      "eligible_clients": 29,
+      "active_clients": 3
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-03",
+      "month_number": 9,
+      "eligible_clients": 29,
+      "active_clients": 6
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-03",
+      "month_number": 10,
+      "eligible_clients": 29,
+      "active_clients": 6
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-03",
+      "month_number": 11,
+      "eligible_clients": 29,
+      "active_clients": 3
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-03",
+      "month_number": 12,
+      "eligible_clients": 29,
+      "active_clients": 6
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-04",
+      "month_number": 0,
+      "eligible_clients": 31,
+      "active_clients": 31
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-04",
+      "month_number": 1,
+      "eligible_clients": 31,
+      "active_clients": 0
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-04",
+      "month_number": 2,
+      "eligible_clients": 31,
+      "active_clients": 0
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-04",
+      "month_number": 3,
+      "eligible_clients": 31,
+      "active_clients": 0
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-04",
+      "month_number": 4,
+      "eligible_clients": 31,
+      "active_clients": 9
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-04",
+      "month_number": 5,
+      "eligible_clients": 31,
+      "active_clients": 11
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-04",
+      "month_number": 6,
+      "eligible_clients": 31,
+      "active_clients": 9
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-04",
+      "month_number": 7,
+      "eligible_clients": 31,
+      "active_clients": 1
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-04",
+      "month_number": 8,
+      "eligible_clients": 31,
+      "active_clients": 4
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-04",
+      "month_number": 9,
+      "eligible_clients": 31,
+      "active_clients": 5
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-04",
+      "month_number": 10,
+      "eligible_clients": 31,
+      "active_clients": 5
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-04",
+      "month_number": 11,
+      "eligible_clients": 31,
+      "active_clients": 9
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-04",
+      "month_number": 12,
+      "eligible_clients": 31,
+      "active_clients": 4
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-05",
+      "month_number": 0,
+      "eligible_clients": 25,
+      "active_clients": 25
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-05",
+      "month_number": 1,
+      "eligible_clients": 25,
+      "active_clients": 0
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-05",
+      "month_number": 2,
+      "eligible_clients": 25,
+      "active_clients": 0
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-05",
+      "month_number": 3,
+      "eligible_clients": 25,
+      "active_clients": 0
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-05",
+      "month_number": 4,
+      "eligible_clients": 25,
+      "active_clients": 6
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-05",
+      "month_number": 5,
+      "eligible_clients": 25,
+      "active_clients": 10
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-05",
+      "month_number": 6,
+      "eligible_clients": 25,
+      "active_clients": 7
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-05",
+      "month_number": 7,
+      "eligible_clients": 25,
+      "active_clients": 2
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-05",
+      "month_number": 8,
+      "eligible_clients": 25,
+      "active_clients": 3
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-05",
+      "month_number": 9,
+      "eligible_clients": 25,
+      "active_clients": 3
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-05",
+      "month_number": 10,
+      "eligible_clients": 25,
+      "active_clients": 4
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-05",
+      "month_number": 11,
+      "eligible_clients": 25,
+      "active_clients": 7
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-05",
+      "month_number": 12,
+      "eligible_clients": 25,
+      "active_clients": 8
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-06",
+      "month_number": 0,
+      "eligible_clients": 32,
+      "active_clients": 32
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-06",
+      "month_number": 1,
+      "eligible_clients": 32,
+      "active_clients": 0
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-06",
+      "month_number": 2,
+      "eligible_clients": 32,
+      "active_clients": 0
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-06",
+      "month_number": 3,
+      "eligible_clients": 32,
+      "active_clients": 1
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-06",
+      "month_number": 4,
+      "eligible_clients": 32,
+      "active_clients": 4
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-06",
+      "month_number": 5,
+      "eligible_clients": 32,
+      "active_clients": 11
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-06",
+      "month_number": 6,
+      "eligible_clients": 32,
+      "active_clients": 12
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-06",
+      "month_number": 7,
+      "eligible_clients": 32,
+      "active_clients": 3
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-06",
+      "month_number": 8,
+      "eligible_clients": 32,
+      "active_clients": 1
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-06",
+      "month_number": 9,
+      "eligible_clients": 32,
+      "active_clients": 3
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-06",
+      "month_number": 10,
+      "eligible_clients": 32,
+      "active_clients": 4
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-06",
+      "month_number": 11,
+      "eligible_clients": 32,
+      "active_clients": 9
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-06",
+      "month_number": 12,
+      "eligible_clients": 32,
+      "active_clients": 10
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-07",
+      "month_number": 0,
+      "eligible_clients": 34,
+      "active_clients": 34
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-07",
+      "month_number": 1,
+      "eligible_clients": 34,
+      "active_clients": 0
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-07",
+      "month_number": 2,
+      "eligible_clients": 34,
+      "active_clients": 0
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-07",
+      "month_number": 3,
+      "eligible_clients": 34,
+      "active_clients": 0
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-07",
+      "month_number": 4,
+      "eligible_clients": 34,
+      "active_clients": 1
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-07",
+      "month_number": 5,
+      "eligible_clients": 34,
+      "active_clients": 10
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-07",
+      "month_number": 6,
+      "eligible_clients": 34,
+      "active_clients": 13
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-07",
+      "month_number": 7,
+      "eligible_clients": 34,
+      "active_clients": 1
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-07",
+      "month_number": 8,
+      "eligible_clients": 34,
+      "active_clients": 1
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-07",
+      "month_number": 9,
+      "eligible_clients": 34,
+      "active_clients": 0
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-07",
+      "month_number": 10,
+      "eligible_clients": 34,
+      "active_clients": 8
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-07",
+      "month_number": 11,
+      "eligible_clients": 34,
+      "active_clients": 8
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-07",
+      "month_number": 12,
+      "eligible_clients": 34,
+      "active_clients": 5
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-08",
+      "month_number": 0,
+      "eligible_clients": 36,
+      "active_clients": 36
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-08",
+      "month_number": 1,
+      "eligible_clients": 36,
+      "active_clients": 0
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-08",
+      "month_number": 2,
+      "eligible_clients": 36,
+      "active_clients": 0
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-08",
+      "month_number": 3,
+      "eligible_clients": 36,
+      "active_clients": 1
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-08",
+      "month_number": 4,
+      "eligible_clients": 36,
+      "active_clients": 6
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-08",
+      "month_number": 5,
+      "eligible_clients": 36,
+      "active_clients": 13
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-08",
+      "month_number": 6,
+      "eligible_clients": 36,
+      "active_clients": 11
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-08",
+      "month_number": 7,
+      "eligible_clients": 36,
+      "active_clients": 2
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-08",
+      "month_number": 8,
+      "eligible_clients": 36,
+      "active_clients": 0
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-08",
+      "month_number": 9,
+      "eligible_clients": 36,
+      "active_clients": 4
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-08",
+      "month_number": 10,
+      "eligible_clients": 36,
+      "active_clients": 10
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-08",
+      "month_number": 11,
+      "eligible_clients": 36,
+      "active_clients": 9
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-09",
+      "month_number": 0,
+      "eligible_clients": 33,
+      "active_clients": 33
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-09",
+      "month_number": 1,
+      "eligible_clients": 33,
+      "active_clients": 0
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-09",
+      "month_number": 2,
+      "eligible_clients": 33,
+      "active_clients": 0
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-09",
+      "month_number": 3,
+      "eligible_clients": 33,
+      "active_clients": 1
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-09",
+      "month_number": 4,
+      "eligible_clients": 33,
+      "active_clients": 4
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-09",
+      "month_number": 5,
+      "eligible_clients": 33,
+      "active_clients": 14
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-09",
+      "month_number": 6,
+      "eligible_clients": 33,
+      "active_clients": 8
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-09",
+      "month_number": 7,
+      "eligible_clients": 33,
+      "active_clients": 3
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-09",
+      "month_number": 8,
+      "eligible_clients": 33,
+      "active_clients": 1
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-09",
+      "month_number": 9,
+      "eligible_clients": 33,
+      "active_clients": 6
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-09",
+      "month_number": 10,
+      "eligible_clients": 33,
+      "active_clients": 9
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-10",
+      "month_number": 0,
+      "eligible_clients": 37,
+      "active_clients": 37
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-10",
+      "month_number": 1,
+      "eligible_clients": 37,
+      "active_clients": 0
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-10",
+      "month_number": 2,
+      "eligible_clients": 37,
+      "active_clients": 0
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-10",
+      "month_number": 3,
+      "eligible_clients": 37,
+      "active_clients": 1
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-10",
+      "month_number": 4,
+      "eligible_clients": 37,
+      "active_clients": 6
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-10",
+      "month_number": 5,
+      "eligible_clients": 37,
+      "active_clients": 16
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-10",
+      "month_number": 6,
+      "eligible_clients": 37,
+      "active_clients": 12
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-10",
+      "month_number": 7,
+      "eligible_clients": 37,
+      "active_clients": 1
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-10",
+      "month_number": 8,
+      "eligible_clients": 37,
+      "active_clients": 2
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-10",
+      "month_number": 9,
+      "eligible_clients": 37,
+      "active_clients": 7
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-11",
+      "month_number": 0,
+      "eligible_clients": 24,
+      "active_clients": 24
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-11",
+      "month_number": 1,
+      "eligible_clients": 24,
+      "active_clients": 0
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-11",
+      "month_number": 2,
+      "eligible_clients": 24,
+      "active_clients": 0
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-11",
+      "month_number": 3,
+      "eligible_clients": 24,
+      "active_clients": 1
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-11",
+      "month_number": 4,
+      "eligible_clients": 24,
+      "active_clients": 4
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-11",
+      "month_number": 5,
+      "eligible_clients": 24,
+      "active_clients": 12
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-11",
+      "month_number": 6,
+      "eligible_clients": 24,
+      "active_clients": 7
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-11",
+      "month_number": 7,
+      "eligible_clients": 24,
+      "active_clients": 0
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-11",
+      "month_number": 8,
+      "eligible_clients": 24,
+      "active_clients": 2
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-12",
+      "month_number": 0,
+      "eligible_clients": 33,
+      "active_clients": 33
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-12",
+      "month_number": 1,
+      "eligible_clients": 33,
+      "active_clients": 0
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-12",
+      "month_number": 2,
+      "eligible_clients": 33,
+      "active_clients": 0
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-12",
+      "month_number": 3,
+      "eligible_clients": 33,
+      "active_clients": 0
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-12",
+      "month_number": 4,
+      "eligible_clients": 33,
+      "active_clients": 6
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-12",
+      "month_number": 5,
+      "eligible_clients": 33,
+      "active_clients": 12
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-12",
+      "month_number": 6,
+      "eligible_clients": 33,
+      "active_clients": 12
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2025-12",
+      "month_number": 7,
+      "eligible_clients": 33,
+      "active_clients": 3
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2026-01",
+      "month_number": 0,
+      "eligible_clients": 29,
+      "active_clients": 29
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2026-01",
+      "month_number": 1,
+      "eligible_clients": 29,
+      "active_clients": 0
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2026-01",
+      "month_number": 2,
+      "eligible_clients": 29,
+      "active_clients": 0
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2026-01",
+      "month_number": 3,
+      "eligible_clients": 29,
+      "active_clients": 2
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2026-01",
+      "month_number": 4,
+      "eligible_clients": 29,
+      "active_clients": 6
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2026-01",
+      "month_number": 5,
+      "eligible_clients": 29,
+      "active_clients": 6
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2026-01",
+      "month_number": 6,
+      "eligible_clients": 29,
+      "active_clients": 8
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2026-02",
+      "month_number": 0,
+      "eligible_clients": 39,
+      "active_clients": 39
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2026-02",
+      "month_number": 1,
+      "eligible_clients": 39,
+      "active_clients": 0
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2026-02",
+      "month_number": 2,
+      "eligible_clients": 39,
+      "active_clients": 0
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2026-02",
+      "month_number": 3,
+      "eligible_clients": 39,
+      "active_clients": 1
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2026-02",
+      "month_number": 4,
+      "eligible_clients": 39,
+      "active_clients": 8
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2026-02",
+      "month_number": 5,
+      "eligible_clients": 39,
+      "active_clients": 11
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2026-03",
+      "month_number": 0,
+      "eligible_clients": 39,
+      "active_clients": 39
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2026-03",
+      "month_number": 1,
+      "eligible_clients": 39,
+      "active_clients": 0
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2026-03",
+      "month_number": 2,
+      "eligible_clients": 39,
+      "active_clients": 0
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2026-03",
+      "month_number": 3,
+      "eligible_clients": 39,
+      "active_clients": 0
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2026-03",
+      "month_number": 4,
+      "eligible_clients": 39,
+      "active_clients": 6
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2026-04",
+      "month_number": 0,
+      "eligible_clients": 29,
+      "active_clients": 29
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2026-04",
+      "month_number": 1,
+      "eligible_clients": 29,
+      "active_clients": 0
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2026-04",
+      "month_number": 2,
+      "eligible_clients": 29,
+      "active_clients": 0
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2026-04",
+      "month_number": 3,
+      "eligible_clients": 29,
+      "active_clients": 2
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2026-05",
+      "month_number": 0,
+      "eligible_clients": 31,
+      "active_clients": 31
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2026-05",
+      "month_number": 1,
+      "eligible_clients": 31,
+      "active_clients": 0
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2026-05",
+      "month_number": 2,
+      "eligible_clients": 31,
+      "active_clients": 0
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2026-06",
+      "month_number": 0,
+      "eligible_clients": 40,
+      "active_clients": 40
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2026-06",
+      "month_number": 1,
+      "eligible_clients": 40,
+      "active_clients": 0
+    },
+    {
+      "market": "Moyen-Orient",
+      "cohort_month": "2026-07",
+      "month_number": 0,
+      "eligible_clients": 30,
+      "active_clients": 30
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-01",
+      "month_number": 0,
+      "eligible_clients": 12,
+      "active_clients": 12
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-01",
+      "month_number": 1,
+      "eligible_clients": 12,
+      "active_clients": 0
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-01",
+      "month_number": 2,
+      "eligible_clients": 12,
+      "active_clients": 0
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-01",
+      "month_number": 3,
+      "eligible_clients": 12,
+      "active_clients": 2
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-01",
+      "month_number": 4,
+      "eligible_clients": 12,
+      "active_clients": 3
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-01",
+      "month_number": 5,
+      "eligible_clients": 12,
+      "active_clients": 4
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-01",
+      "month_number": 6,
+      "eligible_clients": 12,
+      "active_clients": 3
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-01",
+      "month_number": 7,
+      "eligible_clients": 12,
+      "active_clients": 2
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-01",
+      "month_number": 8,
+      "eligible_clients": 12,
+      "active_clients": 2
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-01",
+      "month_number": 9,
+      "eligible_clients": 12,
+      "active_clients": 2
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-01",
+      "month_number": 10,
+      "eligible_clients": 12,
+      "active_clients": 3
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-01",
+      "month_number": 11,
+      "eligible_clients": 12,
+      "active_clients": 2
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-01",
+      "month_number": 12,
+      "eligible_clients": 12,
+      "active_clients": 1
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-02",
+      "month_number": 0,
+      "eligible_clients": 28,
+      "active_clients": 28
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-02",
+      "month_number": 1,
+      "eligible_clients": 28,
+      "active_clients": 0
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-02",
+      "month_number": 2,
+      "eligible_clients": 28,
+      "active_clients": 0
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-02",
+      "month_number": 3,
+      "eligible_clients": 28,
+      "active_clients": 1
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-02",
+      "month_number": 4,
+      "eligible_clients": 28,
+      "active_clients": 10
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-02",
+      "month_number": 5,
+      "eligible_clients": 28,
+      "active_clients": 9
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-02",
+      "month_number": 6,
+      "eligible_clients": 28,
+      "active_clients": 5
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-02",
+      "month_number": 7,
+      "eligible_clients": 28,
+      "active_clients": 2
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-02",
+      "month_number": 8,
+      "eligible_clients": 28,
+      "active_clients": 2
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-02",
+      "month_number": 9,
+      "eligible_clients": 28,
+      "active_clients": 6
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-02",
+      "month_number": 10,
+      "eligible_clients": 28,
+      "active_clients": 6
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-02",
+      "month_number": 11,
+      "eligible_clients": 28,
+      "active_clients": 4
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-02",
+      "month_number": 12,
+      "eligible_clients": 28,
+      "active_clients": 3
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-03",
+      "month_number": 0,
+      "eligible_clients": 47,
+      "active_clients": 47
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-03",
+      "month_number": 1,
+      "eligible_clients": 47,
+      "active_clients": 0
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-03",
+      "month_number": 2,
+      "eligible_clients": 47,
+      "active_clients": 0
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-03",
+      "month_number": 3,
+      "eligible_clients": 47,
+      "active_clients": 0
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-03",
+      "month_number": 4,
+      "eligible_clients": 47,
+      "active_clients": 7
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-03",
+      "month_number": 5,
+      "eligible_clients": 47,
+      "active_clients": 18
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-03",
+      "month_number": 6,
+      "eligible_clients": 47,
+      "active_clients": 13
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-03",
+      "month_number": 7,
+      "eligible_clients": 47,
+      "active_clients": 4
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-03",
+      "month_number": 8,
+      "eligible_clients": 47,
+      "active_clients": 5
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-03",
+      "month_number": 9,
+      "eligible_clients": 47,
+      "active_clients": 5
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-03",
+      "month_number": 10,
+      "eligible_clients": 47,
+      "active_clients": 8
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-03",
+      "month_number": 11,
+      "eligible_clients": 47,
+      "active_clients": 8
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-03",
+      "month_number": 12,
+      "eligible_clients": 47,
+      "active_clients": 9
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-04",
+      "month_number": 0,
+      "eligible_clients": 44,
+      "active_clients": 44
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-04",
+      "month_number": 1,
+      "eligible_clients": 44,
+      "active_clients": 0
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-04",
+      "month_number": 2,
+      "eligible_clients": 44,
+      "active_clients": 0
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-04",
+      "month_number": 3,
+      "eligible_clients": 44,
+      "active_clients": 1
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-04",
+      "month_number": 4,
+      "eligible_clients": 44,
+      "active_clients": 5
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-04",
+      "month_number": 5,
+      "eligible_clients": 44,
+      "active_clients": 18
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-04",
+      "month_number": 6,
+      "eligible_clients": 44,
+      "active_clients": 16
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-04",
+      "month_number": 7,
+      "eligible_clients": 44,
+      "active_clients": 1
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-04",
+      "month_number": 8,
+      "eligible_clients": 44,
+      "active_clients": 1
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-04",
+      "month_number": 9,
+      "eligible_clients": 44,
+      "active_clients": 6
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-04",
+      "month_number": 10,
+      "eligible_clients": 44,
+      "active_clients": 11
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-04",
+      "month_number": 11,
+      "eligible_clients": 44,
+      "active_clients": 13
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-04",
+      "month_number": 12,
+      "eligible_clients": 44,
+      "active_clients": 3
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-05",
+      "month_number": 0,
+      "eligible_clients": 52,
+      "active_clients": 52
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-05",
+      "month_number": 1,
+      "eligible_clients": 52,
+      "active_clients": 0
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-05",
+      "month_number": 2,
+      "eligible_clients": 52,
+      "active_clients": 0
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-05",
+      "month_number": 3,
+      "eligible_clients": 52,
+      "active_clients": 3
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-05",
+      "month_number": 4,
+      "eligible_clients": 52,
+      "active_clients": 3
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-05",
+      "month_number": 5,
+      "eligible_clients": 52,
+      "active_clients": 19
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-05",
+      "month_number": 6,
+      "eligible_clients": 52,
+      "active_clients": 19
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-05",
+      "month_number": 7,
+      "eligible_clients": 52,
+      "active_clients": 5
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-05",
+      "month_number": 8,
+      "eligible_clients": 52,
+      "active_clients": 2
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-05",
+      "month_number": 9,
+      "eligible_clients": 52,
+      "active_clients": 5
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-05",
+      "month_number": 10,
+      "eligible_clients": 52,
+      "active_clients": 9
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-05",
+      "month_number": 11,
+      "eligible_clients": 52,
+      "active_clients": 15
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-05",
+      "month_number": 12,
+      "eligible_clients": 52,
+      "active_clients": 11
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-06",
+      "month_number": 0,
+      "eligible_clients": 51,
+      "active_clients": 51
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-06",
+      "month_number": 1,
+      "eligible_clients": 51,
+      "active_clients": 0
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-06",
+      "month_number": 2,
+      "eligible_clients": 51,
+      "active_clients": 0
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-06",
+      "month_number": 3,
+      "eligible_clients": 51,
+      "active_clients": 2
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-06",
+      "month_number": 4,
+      "eligible_clients": 51,
+      "active_clients": 13
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-06",
+      "month_number": 5,
+      "eligible_clients": 51,
+      "active_clients": 14
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-06",
+      "month_number": 6,
+      "eligible_clients": 51,
+      "active_clients": 15
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-06",
+      "month_number": 7,
+      "eligible_clients": 51,
+      "active_clients": 5
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-06",
+      "month_number": 8,
+      "eligible_clients": 51,
+      "active_clients": 4
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-06",
+      "month_number": 9,
+      "eligible_clients": 51,
+      "active_clients": 3
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-06",
+      "month_number": 10,
+      "eligible_clients": 51,
+      "active_clients": 14
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-06",
+      "month_number": 11,
+      "eligible_clients": 51,
+      "active_clients": 10
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-06",
+      "month_number": 12,
+      "eligible_clients": 51,
+      "active_clients": 9
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-07",
+      "month_number": 0,
+      "eligible_clients": 45,
+      "active_clients": 45
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-07",
+      "month_number": 1,
+      "eligible_clients": 45,
+      "active_clients": 0
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-07",
+      "month_number": 2,
+      "eligible_clients": 45,
+      "active_clients": 0
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-07",
+      "month_number": 3,
+      "eligible_clients": 45,
+      "active_clients": 4
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-07",
+      "month_number": 4,
+      "eligible_clients": 45,
+      "active_clients": 9
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-07",
+      "month_number": 5,
+      "eligible_clients": 45,
+      "active_clients": 15
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-07",
+      "month_number": 6,
+      "eligible_clients": 45,
+      "active_clients": 15
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-07",
+      "month_number": 7,
+      "eligible_clients": 45,
+      "active_clients": 5
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-07",
+      "month_number": 8,
+      "eligible_clients": 45,
+      "active_clients": 4
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-07",
+      "month_number": 9,
+      "eligible_clients": 45,
+      "active_clients": 7
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-07",
+      "month_number": 10,
+      "eligible_clients": 45,
+      "active_clients": 14
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-07",
+      "month_number": 11,
+      "eligible_clients": 45,
+      "active_clients": 11
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-07",
+      "month_number": 12,
+      "eligible_clients": 45,
+      "active_clients": 8
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-08",
+      "month_number": 0,
+      "eligible_clients": 40,
+      "active_clients": 40
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-08",
+      "month_number": 1,
+      "eligible_clients": 40,
+      "active_clients": 0
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-08",
+      "month_number": 2,
+      "eligible_clients": 40,
+      "active_clients": 0
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-08",
+      "month_number": 3,
+      "eligible_clients": 40,
+      "active_clients": 1
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-08",
+      "month_number": 4,
+      "eligible_clients": 40,
+      "active_clients": 7
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-08",
+      "month_number": 5,
+      "eligible_clients": 40,
+      "active_clients": 15
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-08",
+      "month_number": 6,
+      "eligible_clients": 40,
+      "active_clients": 8
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-08",
+      "month_number": 7,
+      "eligible_clients": 40,
+      "active_clients": 3
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-08",
+      "month_number": 8,
+      "eligible_clients": 40,
+      "active_clients": 1
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-08",
+      "month_number": 9,
+      "eligible_clients": 40,
+      "active_clients": 4
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-08",
+      "month_number": 10,
+      "eligible_clients": 40,
+      "active_clients": 11
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-08",
+      "month_number": 11,
+      "eligible_clients": 40,
+      "active_clients": 8
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-09",
+      "month_number": 0,
+      "eligible_clients": 55,
+      "active_clients": 55
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-09",
+      "month_number": 1,
+      "eligible_clients": 55,
+      "active_clients": 0
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-09",
+      "month_number": 2,
+      "eligible_clients": 55,
+      "active_clients": 0
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-09",
+      "month_number": 3,
+      "eligible_clients": 55,
+      "active_clients": 1
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-09",
+      "month_number": 4,
+      "eligible_clients": 55,
+      "active_clients": 7
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-09",
+      "month_number": 5,
+      "eligible_clients": 55,
+      "active_clients": 16
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-09",
+      "month_number": 6,
+      "eligible_clients": 55,
+      "active_clients": 20
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-09",
+      "month_number": 7,
+      "eligible_clients": 55,
+      "active_clients": 5
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-09",
+      "month_number": 8,
+      "eligible_clients": 55,
+      "active_clients": 0
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-09",
+      "month_number": 9,
+      "eligible_clients": 55,
+      "active_clients": 5
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-09",
+      "month_number": 10,
+      "eligible_clients": 55,
+      "active_clients": 12
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-10",
+      "month_number": 0,
+      "eligible_clients": 50,
+      "active_clients": 50
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-10",
+      "month_number": 1,
+      "eligible_clients": 50,
+      "active_clients": 0
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-10",
+      "month_number": 2,
+      "eligible_clients": 50,
+      "active_clients": 0
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-10",
+      "month_number": 3,
+      "eligible_clients": 50,
+      "active_clients": 0
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-10",
+      "month_number": 4,
+      "eligible_clients": 50,
+      "active_clients": 9
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-10",
+      "month_number": 5,
+      "eligible_clients": 50,
+      "active_clients": 22
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-10",
+      "month_number": 6,
+      "eligible_clients": 50,
+      "active_clients": 11
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-10",
+      "month_number": 7,
+      "eligible_clients": 50,
+      "active_clients": 3
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-10",
+      "month_number": 8,
+      "eligible_clients": 50,
+      "active_clients": 3
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-10",
+      "month_number": 9,
+      "eligible_clients": 50,
+      "active_clients": 8
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-11",
+      "month_number": 0,
+      "eligible_clients": 45,
+      "active_clients": 45
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-11",
+      "month_number": 1,
+      "eligible_clients": 45,
+      "active_clients": 0
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-11",
+      "month_number": 2,
+      "eligible_clients": 45,
+      "active_clients": 0
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-11",
+      "month_number": 3,
+      "eligible_clients": 45,
+      "active_clients": 3
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-11",
+      "month_number": 4,
+      "eligible_clients": 45,
+      "active_clients": 11
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-11",
+      "month_number": 5,
+      "eligible_clients": 45,
+      "active_clients": 17
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-11",
+      "month_number": 6,
+      "eligible_clients": 45,
+      "active_clients": 9
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-11",
+      "month_number": 7,
+      "eligible_clients": 45,
+      "active_clients": 1
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-11",
+      "month_number": 8,
+      "eligible_clients": 45,
+      "active_clients": 3
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-12",
+      "month_number": 0,
+      "eligible_clients": 50,
+      "active_clients": 50
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-12",
+      "month_number": 1,
+      "eligible_clients": 50,
+      "active_clients": 0
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-12",
+      "month_number": 2,
+      "eligible_clients": 50,
+      "active_clients": 1
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-12",
+      "month_number": 3,
+      "eligible_clients": 50,
+      "active_clients": 3
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-12",
+      "month_number": 4,
+      "eligible_clients": 50,
+      "active_clients": 5
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-12",
+      "month_number": 5,
+      "eligible_clients": 50,
+      "active_clients": 18
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-12",
+      "month_number": 6,
+      "eligible_clients": 50,
+      "active_clients": 14
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2025-12",
+      "month_number": 7,
+      "eligible_clients": 50,
+      "active_clients": 5
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2026-01",
+      "month_number": 0,
+      "eligible_clients": 46,
+      "active_clients": 46
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2026-01",
+      "month_number": 1,
+      "eligible_clients": 46,
+      "active_clients": 0
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2026-01",
+      "month_number": 2,
+      "eligible_clients": 46,
+      "active_clients": 0
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2026-01",
+      "month_number": 3,
+      "eligible_clients": 46,
+      "active_clients": 0
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2026-01",
+      "month_number": 4,
+      "eligible_clients": 46,
+      "active_clients": 7
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2026-01",
+      "month_number": 5,
+      "eligible_clients": 46,
+      "active_clients": 15
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2026-01",
+      "month_number": 6,
+      "eligible_clients": 46,
+      "active_clients": 11
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2026-02",
+      "month_number": 0,
+      "eligible_clients": 48,
+      "active_clients": 48
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2026-02",
+      "month_number": 1,
+      "eligible_clients": 48,
+      "active_clients": 0
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2026-02",
+      "month_number": 2,
+      "eligible_clients": 48,
+      "active_clients": 0
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2026-02",
+      "month_number": 3,
+      "eligible_clients": 48,
+      "active_clients": 1
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2026-02",
+      "month_number": 4,
+      "eligible_clients": 48,
+      "active_clients": 7
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2026-02",
+      "month_number": 5,
+      "eligible_clients": 48,
+      "active_clients": 17
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2026-03",
+      "month_number": 0,
+      "eligible_clients": 48,
+      "active_clients": 48
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2026-03",
+      "month_number": 1,
+      "eligible_clients": 48,
+      "active_clients": 0
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2026-03",
+      "month_number": 2,
+      "eligible_clients": 48,
+      "active_clients": 0
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2026-03",
+      "month_number": 3,
+      "eligible_clients": 48,
+      "active_clients": 6
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2026-03",
+      "month_number": 4,
+      "eligible_clients": 48,
+      "active_clients": 6
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2026-04",
+      "month_number": 0,
+      "eligible_clients": 41,
+      "active_clients": 41
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2026-04",
+      "month_number": 1,
+      "eligible_clients": 41,
+      "active_clients": 0
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2026-04",
+      "month_number": 2,
+      "eligible_clients": 41,
+      "active_clients": 0
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2026-04",
+      "month_number": 3,
+      "eligible_clients": 41,
+      "active_clients": 3
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2026-05",
+      "month_number": 0,
+      "eligible_clients": 48,
+      "active_clients": 48
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2026-05",
+      "month_number": 1,
+      "eligible_clients": 48,
+      "active_clients": 0
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2026-05",
+      "month_number": 2,
+      "eligible_clients": 48,
+      "active_clients": 0
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2026-06",
+      "month_number": 0,
+      "eligible_clients": 49,
+      "active_clients": 49
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2026-06",
+      "month_number": 1,
+      "eligible_clients": 49,
+      "active_clients": 0
+    },
+    {
+      "market": "USA",
+      "cohort_month": "2026-07",
+      "month_number": 0,
+      "eligible_clients": 44,
+      "active_clients": 44
     }
   ],
   "rfm_segments": [
     {
       "segment": "Champions",
-      "nb_clients": 481,
-      "montant_moyen_eur": 98944.0,
-      "recence_moyenne_jours": 32.0,
-      "frequence_moyenne": 3.52
+      "nb_clients": 434,
+      "montant_moyen_eur": 101540.23,
+      "recence_moyenne_jours": 30.78,
+      "frequence_moyenne": 3.65,
+      "score_r_moy": 4.52,
+      "score_f_moy": 4.5,
+      "score_m_moy": 4.54
     },
     {
       "segment": "Clients fidèles",
-      "nb_clients": 950,
-      "montant_moyen_eur": 45655.0,
-      "recence_moyenne_jours": 57.0,
-      "frequence_moyenne": 2.63
-    },
-    {
-      "segment": "Prometteurs",
-      "nb_clients": 482,
-      "montant_moyen_eur": 25880.0,
-      "recence_moyenne_jours": 34.0,
-      "frequence_moyenne": 1.09
-    },
-    {
-      "segment": "Standard",
-      "nb_clients": 432,
-      "montant_moyen_eur": 16350.0,
-      "recence_moyenne_jours": 116.0,
-      "frequence_moyenne": 1.54
-    },
-    {
-      "segment": "À risque",
-      "nb_clients": 562,
-      "montant_moyen_eur": 66159.0,
-      "recence_moyenne_jours": 161.0,
-      "frequence_moyenne": 2.56
+      "nb_clients": 451,
+      "montant_moyen_eur": 54785.98,
+      "recence_moyenne_jours": 63.13,
+      "frequence_moyenne": 3.34,
+      "score_r_moy": 3.57,
+      "score_f_moy": 4.29,
+      "score_m_moy": 3.36
     },
     {
       "segment": "Perdus",
-      "nb_clients": 701,
-      "montant_moyen_eur": 21176.0,
-      "recence_moyenne_jours": 225.0,
-      "frequence_moyenne": 1.04
+      "nb_clients": 1140,
+      "montant_moyen_eur": 28464.19,
+      "recence_moyenne_jours": 206.47,
+      "frequence_moyenne": 1.41,
+      "score_r_moy": 1.44,
+      "score_f_moy": 1.41,
+      "score_m_moy": 2.51
+    },
+    {
+      "segment": "Prometteurs",
+      "nb_clients": 829,
+      "montant_moyen_eur": 31595.08,
+      "recence_moyenne_jours": 33.19,
+      "frequence_moyenne": 1.48,
+      "score_r_moy": 4.48,
+      "score_f_moy": 1.48,
+      "score_m_moy": 2.56
+    },
+    {
+      "segment": "Standard",
+      "nb_clients": 479,
+      "montant_moyen_eur": 28795.1,
+      "recence_moyenne_jours": 87.55,
+      "frequence_moyenne": 1.58,
+      "score_r_moy": 2.91,
+      "score_f_moy": 1.66,
+      "score_m_moy": 2.57
+    },
+    {
+      "segment": "À risque",
+      "nb_clients": 275,
+      "montant_moyen_eur": 77512.81,
+      "recence_moyenne_jours": 138.36,
+      "frequence_moyenne": 3.16,
+      "score_r_moy": 1.73,
+      "score_f_moy": 4.15,
+      "score_m_moy": 4.08
+    }
+  ],
+  "rfm_par_marche": [
+    {
+      "market": "Chine",
+      "segment": "Champions",
+      "nb_clients": 98,
+      "montant_moyen_eur": 113619.15,
+      "recence_moyenne_jours": 31.23,
+      "frequence_moyenne": 3.67,
+      "score_r_moy": 4.51,
+      "score_f_moy": 4.54,
+      "score_m_moy": 4.53
+    },
+    {
+      "market": "Chine",
+      "segment": "Clients fidèles",
+      "nb_clients": 105,
+      "montant_moyen_eur": 56727.51,
+      "recence_moyenne_jours": 61.34,
+      "frequence_moyenne": 3.28,
+      "score_r_moy": 3.65,
+      "score_f_moy": 4.28,
+      "score_m_moy": 3.35
+    },
+    {
+      "market": "Chine",
+      "segment": "Perdus",
+      "nb_clients": 251,
+      "montant_moyen_eur": 34466.29,
+      "recence_moyenne_jours": 205.58,
+      "frequence_moyenne": 1.41,
+      "score_r_moy": 1.43,
+      "score_f_moy": 1.41,
+      "score_m_moy": 2.59
+    },
+    {
+      "market": "Chine",
+      "segment": "Prometteurs",
+      "nb_clients": 160,
+      "montant_moyen_eur": 27466.75,
+      "recence_moyenne_jours": 32.87,
+      "frequence_moyenne": 1.45,
+      "score_r_moy": 4.52,
+      "score_f_moy": 1.45,
+      "score_m_moy": 2.58
+    },
+    {
+      "market": "Chine",
+      "segment": "Standard",
+      "nb_clients": 109,
+      "montant_moyen_eur": 27938.22,
+      "recence_moyenne_jours": 86.83,
+      "frequence_moyenne": 1.55,
+      "score_r_moy": 2.91,
+      "score_f_moy": 1.62,
+      "score_m_moy": 2.47
+    },
+    {
+      "market": "Chine",
+      "segment": "À risque",
+      "nb_clients": 69,
+      "montant_moyen_eur": 89336.35,
+      "recence_moyenne_jours": 139.19,
+      "frequence_moyenne": 3.19,
+      "score_r_moy": 1.7,
+      "score_f_moy": 4.19,
+      "score_m_moy": 4.13
+    },
+    {
+      "market": "France (siège)",
+      "segment": "Champions",
+      "nb_clients": 93,
+      "montant_moyen_eur": 85649.74,
+      "recence_moyenne_jours": 27.84,
+      "frequence_moyenne": 3.59,
+      "score_r_moy": 4.61,
+      "score_f_moy": 4.46,
+      "score_m_moy": 4.51
+    },
+    {
+      "market": "France (siège)",
+      "segment": "Clients fidèles",
+      "nb_clients": 104,
+      "montant_moyen_eur": 60148.75,
+      "recence_moyenne_jours": 68.0,
+      "frequence_moyenne": 3.31,
+      "score_r_moy": 3.48,
+      "score_f_moy": 4.26,
+      "score_m_moy": 3.52
+    },
+    {
+      "market": "France (siège)",
+      "segment": "Perdus",
+      "nb_clients": 282,
+      "montant_moyen_eur": 25982.66,
+      "recence_moyenne_jours": 214.75,
+      "frequence_moyenne": 1.35,
+      "score_r_moy": 1.43,
+      "score_f_moy": 1.35,
+      "score_m_moy": 2.39
+    },
+    {
+      "market": "France (siège)",
+      "segment": "Prometteurs",
+      "nb_clients": 217,
+      "montant_moyen_eur": 31201.05,
+      "recence_moyenne_jours": 32.95,
+      "frequence_moyenne": 1.53,
+      "score_r_moy": 4.5,
+      "score_f_moy": 1.53,
+      "score_m_moy": 2.65
+    },
+    {
+      "market": "France (siège)",
+      "segment": "Standard",
+      "nb_clients": 119,
+      "montant_moyen_eur": 27142.41,
+      "recence_moyenne_jours": 87.91,
+      "frequence_moyenne": 1.61,
+      "score_r_moy": 2.89,
+      "score_f_moy": 1.71,
+      "score_m_moy": 2.53
+    },
+    {
+      "market": "France (siège)",
+      "segment": "À risque",
+      "nb_clients": 60,
+      "montant_moyen_eur": 93924.12,
+      "recence_moyenne_jours": 141.65,
+      "frequence_moyenne": 3.2,
+      "score_r_moy": 1.75,
+      "score_f_moy": 4.18,
+      "score_m_moy": 4.13
+    },
+    {
+      "market": "Japon",
+      "segment": "Champions",
+      "nb_clients": 67,
+      "montant_moyen_eur": 101770.83,
+      "recence_moyenne_jours": 35.55,
+      "frequence_moyenne": 3.67,
+      "score_r_moy": 4.45,
+      "score_f_moy": 4.49,
+      "score_m_moy": 4.54
+    },
+    {
+      "market": "Japon",
+      "segment": "Clients fidèles",
+      "nb_clients": 63,
+      "montant_moyen_eur": 46225.04,
+      "recence_moyenne_jours": 58.08,
+      "frequence_moyenne": 3.49,
+      "score_r_moy": 3.7,
+      "score_f_moy": 4.38,
+      "score_m_moy": 3.06
+    },
+    {
+      "market": "Japon",
+      "segment": "Perdus",
+      "nb_clients": 149,
+      "montant_moyen_eur": 28228.26,
+      "recence_moyenne_jours": 197.79,
+      "frequence_moyenne": 1.43,
+      "score_r_moy": 1.45,
+      "score_f_moy": 1.43,
+      "score_m_moy": 2.63
+    },
+    {
+      "market": "Japon",
+      "segment": "Prometteurs",
+      "nb_clients": 121,
+      "montant_moyen_eur": 37035.28,
+      "recence_moyenne_jours": 34.64,
+      "frequence_moyenne": 1.46,
+      "score_r_moy": 4.45,
+      "score_f_moy": 1.46,
+      "score_m_moy": 2.3
+    },
+    {
+      "market": "Japon",
+      "segment": "Standard",
+      "nb_clients": 75,
+      "montant_moyen_eur": 32103.1,
+      "recence_moyenne_jours": 88.4,
+      "frequence_moyenne": 1.63,
+      "score_r_moy": 2.92,
+      "score_f_moy": 1.69,
+      "score_m_moy": 2.8
+    },
+    {
+      "market": "Japon",
+      "segment": "À risque",
+      "nb_clients": 42,
+      "montant_moyen_eur": 67602.95,
+      "recence_moyenne_jours": 134.45,
+      "frequence_moyenne": 3.14,
+      "score_r_moy": 1.71,
+      "score_f_moy": 4.12,
+      "score_m_moy": 4.02
+    },
+    {
+      "market": "Moyen-Orient",
+      "segment": "Champions",
+      "nb_clients": 65,
+      "montant_moyen_eur": 112226.68,
+      "recence_moyenne_jours": 31.78,
+      "frequence_moyenne": 3.54,
+      "score_r_moy": 4.46,
+      "score_f_moy": 4.37,
+      "score_m_moy": 4.54
+    },
+    {
+      "market": "Moyen-Orient",
+      "segment": "Clients fidèles",
+      "nb_clients": 84,
+      "montant_moyen_eur": 43713.27,
+      "recence_moyenne_jours": 58.4,
+      "frequence_moyenne": 3.38,
+      "score_r_moy": 3.64,
+      "score_f_moy": 4.32,
+      "score_m_moy": 3.26
+    },
+    {
+      "market": "Moyen-Orient",
+      "segment": "Perdus",
+      "nb_clients": 183,
+      "montant_moyen_eur": 23974.13,
+      "recence_moyenne_jours": 201.21,
+      "frequence_moyenne": 1.39,
+      "score_r_moy": 1.46,
+      "score_f_moy": 1.39,
+      "score_m_moy": 2.47
+    },
+    {
+      "market": "Moyen-Orient",
+      "segment": "Prometteurs",
+      "nb_clients": 137,
+      "montant_moyen_eur": 36499.06,
+      "recence_moyenne_jours": 31.67,
+      "frequence_moyenne": 1.45,
+      "score_r_moy": 4.47,
+      "score_f_moy": 1.45,
+      "score_m_moy": 2.66
+    },
+    {
+      "market": "Moyen-Orient",
+      "segment": "Standard",
+      "nb_clients": 73,
+      "montant_moyen_eur": 27680.14,
+      "recence_moyenne_jours": 89.92,
+      "frequence_moyenne": 1.64,
+      "score_r_moy": 2.89,
+      "score_f_moy": 1.74,
+      "score_m_moy": 2.42
+    },
+    {
+      "market": "Moyen-Orient",
+      "segment": "À risque",
+      "nb_clients": 39,
+      "montant_moyen_eur": 75688.3,
+      "recence_moyenne_jours": 140.33,
+      "frequence_moyenne": 3.15,
+      "score_r_moy": 1.69,
+      "score_f_moy": 4.13,
+      "score_m_moy": 4.18
+    },
+    {
+      "market": "USA",
+      "segment": "Champions",
+      "nb_clients": 111,
+      "montant_moyen_eur": 97792.58,
+      "recence_moyenne_jours": 29.37,
+      "frequence_moyenne": 3.74,
+      "score_r_moy": 4.54,
+      "score_f_moy": 4.57,
+      "score_m_moy": 4.57
+    },
+    {
+      "market": "USA",
+      "segment": "Clients fidèles",
+      "nb_clients": 95,
+      "montant_moyen_eur": 62237.09,
+      "recence_moyenne_jours": 67.28,
+      "frequence_moyenne": 3.31,
+      "score_r_moy": 3.44,
+      "score_f_moy": 4.25,
+      "score_m_moy": 3.47
+    },
+    {
+      "market": "USA",
+      "segment": "Perdus",
+      "nb_clients": 275,
+      "montant_moyen_eur": 28646.36,
+      "recence_moyenne_jours": 207.0,
+      "frequence_moyenne": 1.46,
+      "score_r_moy": 1.43,
+      "score_f_moy": 1.46,
+      "score_m_moy": 2.53
+    },
+    {
+      "market": "USA",
+      "segment": "Prometteurs",
+      "nb_clients": 194,
+      "montant_moyen_eur": 28584.39,
+      "recence_moyenne_jours": 33.88,
+      "frequence_moyenne": 1.47,
+      "score_r_moy": 4.46,
+      "score_f_moy": 1.47,
+      "score_m_moy": 2.56
+    },
+    {
+      "market": "USA",
+      "segment": "Standard",
+      "nb_clients": 103,
+      "montant_moyen_eur": 29992.8,
+      "recence_moyenne_jours": 85.58,
+      "frequence_moyenne": 1.51,
+      "score_r_moy": 2.94,
+      "score_f_moy": 1.57,
+      "score_m_moy": 2.64
+    },
+    {
+      "market": "USA",
+      "segment": "À risque",
+      "nb_clients": 65,
+      "montant_moyen_eur": 57310.77,
+      "recence_moyenne_jours": 135.78,
+      "frequence_moyenne": 3.11,
+      "score_r_moy": 1.77,
+      "score_f_moy": 4.11,
+      "score_m_moy": 3.94
     }
   ],
   "touchpoints_summary": [

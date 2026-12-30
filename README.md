@@ -8,7 +8,7 @@ Projet  de simulation d'analyse de données d'une maison de joaillerie VCA
 ## Pourquoi ce projet
 
 Le projet couvre deux volets qui se répondent : une expertise **valeur
-et fidélisation client** (CLV, rétention, panier moyen, RFM) et une expertise
+et fidélisation client** (dépense client observée, rétention, panier moyen, RFM) et une expertise
 **parcours client omnicanal** (boutique / digital / événementiel), le tout au
 service d'une mission transverse d'**harmonisation des indicateurs entre le
 siège et les marchés**. Ce projet reproduit cette chaîne complète, de la
@@ -19,8 +19,8 @@ concrète plutôt que déclarative de ces sujets.
 
 | Thématique | Où | Détail |
 |---|---|---|
-| Génération de données | `data/` | Base clients / transactions / points de contact CRM multi-marchés, 24 mois, avec dynamique comportementale réaliste |
-| Requêtes SQL | `sql/` | 6 requêtes BigQuery : CLV, rétention/cohortes, panier moyen, mix omnicanal, harmonisation marchés, segmentation RFM |
+| Génération de données | `data/` | Base clients / transactions / points de contact CRM multi-marchés, 23 mois calendaires, avec dynamique comportementale réaliste |
+| Requêtes SQL | `sql/` | 6 requêtes BigQuery : dépense client observée, rétention/cohortes, panier moyen, mix omnicanal, harmonisation marchés, segmentation RFM |
 | Analyse Python | `analysis/` | Script pandas qui recalcule les mêmes indicateurs et exporte le JSON consommé par le dashboard |
 | Documentation KPI | `kpi-documentation/` | Définition, formule, usage métier et limites de chaque indicateur |
 | Dashboard | `dashboard/` | Restitution en une page HTML autonome, esthétique "maison de luxe" (ivoire / noir / or), thème clair/sombre |
@@ -65,9 +65,9 @@ qui est le script réellement exécuté pour produire les données du dashboard.
 
 - **Harmonisation siège/marchés** : toute transaction porte un montant en
   devise locale *et* son équivalent EUR ; tous les indicateurs consolidés
-  utilisent exclusivement l'EUR, sur une fenêtre de 24 mois identique pour
+  utilisent exclusivement l'EUR, sur une fenêtre de 23 mois calendaires identique pour
   tous les marchés (voir `kpi-documentation/documentation_kpis.md`, section 1).
-- **CLV moyenne ET médiane** : la distribution de la dépense est très
+- **Dépense observée moyenne ET médiane** : la distribution de la dépense est très
   asymétrique en joaillerie (quelques achats Haute Joaillerie très élevés) ;
   la médiane évite de surestimer la valeur du client "typique" d'un segment.
 - **RFM en complément du tier CRM**, pas à sa place : le tier reflète la
@@ -86,3 +86,16 @@ qui est le script réellement exécuté pour produire les données du dashboard.
   `kpi-documentation/documentation_kpis.md`, section 9 "Sources et
   calibration marché", pour le détail sourcé et les limites assumées.
 
+
+## Reproduction du dashboard
+
+Depuis la racine du dépôt :
+
+```bash
+python -m pip install -r requirements.txt
+python data/generate_synthetic_data.py
+python analysis/build_dashboard_data.py
+python -m unittest discover -s tests
+```
+
+La première date d'achat (NULL pour non-acheteurs) et l'activité à six mois sont dérivées des achats observés. La fenêtre couvre 23 mois complets (septembre 2024 à juillet 2026 inclus). Les tables BigQuery sont des requêtes illustratives non exécutées sur un compte distant ; les définitions et agrégations sont alignées sur pandas, avec une seule fenêtre et un test de cohérence des données. Le JSON complet inclut la matrice des cohortes ; le template embarque un sous-ensemble des résultats calculés dans les deux pages HTML. Rétention pondérée, cohortes éligibles, cellules zéro incluses. Dépense observée ≠ CLV prédictive. Les associations de parcours ne permettent pas d’inférer la causalité.

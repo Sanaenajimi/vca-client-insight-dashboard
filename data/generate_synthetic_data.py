@@ -3,7 +3,7 @@ Génération d'un jeu de données clients / transactions simulé
 ================================================================
 Simule une base clients multi-marchés d'une maison de joaillerie de luxe
 (clients, transactions boutique/en ligne/événements, points de contact CRM)
-sur 24 mois, pour illustrer le rôle de Data Analyst au sein d'un
+sur 23 mois calendaires, pour illustrer le rôle de Data Analyst au sein d'un
 département Client Insight & Data.
 
 Ce jeu de données est 100% simulé (aucune donnée réelle d'aucune maison
@@ -49,7 +49,7 @@ ACQUISITION_CHANNELS = ["Boutique (walk-in)", "Recommandation VIC", "Digital / e
 TOUCHPOINT_TYPES = ["Rendez-vous boutique", "Appel conseiller de vente", "Événement VIC", "Ouverture newsletter", "Visite site e-commerce"]
 
 TIER_THRESHOLDS = [
-    # (tier, seuil de dépense cumulée EUR sur 24 mois)
+    # (tier, seuil de dépense cumulée EUR sur 23 mois calendaires)
     ("Very VIP", 220000),
     ("VIC", 65000),
     ("Client fidèle", 18000),
@@ -68,7 +68,7 @@ def generate(n_customers: int, seed: int):
     rng = np.random.default_rng(seed)
     start_date = datetime(2024, 9, 1)
     end_date = datetime(2026, 8, 1)
-    total_months = 24
+    total_months = 23
 
     market_names = [m[0] for m in MARKETS]
     market_weights = np.array([m[3] for m in MARKETS], dtype=float)
@@ -101,10 +101,12 @@ def generate(n_customers: int, seed: int):
         affinity = rng.beta(1.3, 7.5)  # la plupart des clients ont une affinité faible, une minorité très élevée (VIC)
         is_high_value = affinity > 0.35
 
-        # probabilité de churn mensuelle (les clients à forte affinité churnent moins)
-        monthly_churn_p = float(np.clip(0.14 - affinity * 0.22, 0.015, 0.14))
+        # probabilité de churn par cycle d’achat (les clients à forte affinité churnent moins)
+        cycle_churn_p = float(np.clip(0.14 - affinity * 0.22, 0.015, 0.14))
 
         active = True
+        first_purchase_date = None
+        last_purchase_date = None
         n_tx = 0
         total_spend_eur = 0.0
         cursor = join_date
@@ -119,7 +121,7 @@ def generate(n_customers: int, seed: int):
                 break
 
             # churn check à chaque cycle
-            if rng.random() < monthly_churn_p:
+            if rng.random() < cycle_churn_p:
                 active = False
 
             channel = rng.choice(["Boutique", "En ligne", "Événement privé"],
@@ -170,7 +172,10 @@ def generate(n_customers: int, seed: int):
                 "amount_eur": round(amount_eur, 2),
                 "piece_exceptionnelle": piece_exceptionnelle,
             })
-            total_spend_eur += amount_eur
+            if first_purchase_date is None:
+                first_purchase_date = cursor.date().isoformat()
+            last_purchase_date = cursor
+            total_spend_eur += round(amount_eur, 2)
             n_tx += 1
 
             # 1 à 3 points de contact CRM autour de chaque achat
@@ -193,12 +198,13 @@ def generate(n_customers: int, seed: int):
             "market": market,
             "boutique_reference": boutique,
             "acquisition_channel": acquisition,
-            "first_purchase_date": join_date.date().isoformat(),
+            "acquisition_date": join_date.date().isoformat(),
+            "first_purchase_date": first_purchase_date,
             "tier": tier,
             "lifetime_transactions": n_tx,
             "lifetime_spend_eur": round(total_spend_eur, 2),
             "omnichannel": len(omnichannel_used) > 1,
-            "is_active_last_6m": bool(active and n_tx > 0),
+            "is_active_last_6m": bool(last_purchase_date is not None and last_purchase_date >= end_date - pd.DateOffset(months=6)),
         })
 
     customers_df = pd.DataFrame(customers)
@@ -211,7 +217,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Génère un jeu de données clients/transactions simulé")
     parser.add_argument("--n-customers", type=int, default=4000)
     parser.add_argument("--seed", type=int, default=42)
-    parser.add_argument("--out-dir", type=str, default=".")
+    parser.add_argument("--out-dir", type=str, default=str(__import__("pathlib").Path(__file__).resolve().parent))
     args = parser.parse_args()
 
     customers_df, transactions_df, touchpoints_df = generate(args.n_customers, args.seed)
