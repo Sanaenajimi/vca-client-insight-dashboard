@@ -22,12 +22,12 @@ WITH tx AS (
 ), activity AS (
  SELECT DISTINCT customer_id,DATE_TRUNC(DATE(transaction_date),MONTH) AS activity_month FROM tx
 ), matrix AS (
- SELECT b.market,b.cohort_month,offset AS month_number,COUNT(*) AS eligible_clients,
+ SELECT b.market,b.cohort_month,month_offset AS month_number,COUNT(*) AS eligible_clients,
         COUNTIF(a.customer_id IS NOT NULL) AS active_clients
- FROM buyers b CROSS JOIN UNNEST(GENERATE_ARRAY(0,12)) AS offset
+ FROM buyers b CROSS JOIN UNNEST(GENERATE_ARRAY(0,12)) AS month_offset
  LEFT JOIN activity a ON a.customer_id=b.customer_id AND
- a.activity_month=DATE_ADD(b.cohort_month,INTERVAL offset MONTH)
- WHERE DATE_ADD(b.cohort_month,INTERVAL offset MONTH)<=DATE '2026-07-01'
+ a.activity_month=DATE_ADD(b.cohort_month,INTERVAL month_offset MONTH)
+ WHERE DATE_ADD(b.cohort_month,INTERVAL month_offset MONTH)<=DATE '2026-07-01'
  GROUP BY 1,2,3
 )
 -- Use SELECT * FROM matrix for market/cohort drilldown (includes zero-activity cells).
